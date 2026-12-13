@@ -74,5 +74,5 @@ def render(source,template,output):
 
 
 if __name__=='__main__':
-    ap=argparse.ArgumentParser();ap.add_argument('--input',default='reports/d1000_final/metrics_summary.json');ap.add_argument('--template',default='reports/d1000_final/README.template.md');ap.add_argument('--output',default='README.md')
+    ap=argparse.ArgumentParser();ap.add_argument('--input',default='reports/d1000_final/metrics_summary.json');ap.add_argument('--template',default='reports/d1000_final/README.template.md');ap.add_argument('--output',default='D1000.md')
     args=ap.parse_args();render(args.input,args.template,args.output)

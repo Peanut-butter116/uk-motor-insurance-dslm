@@ -1,5 +1,7 @@
 # Dataset source and privacy
 
+For the D1000, D1500 and D2000 releases, see the [current dataset catalogue](../data/README.md). The notes below document the October interim snapshot.
+
 [Data production repository](https://github.com/Peanut-butter116/uk-insurance-QA-data) owns collection, generation, validation, leakage screening and exports. Restricted records remain in its private local storage.
 
 [Main research repository](https://github.com/Peanut-butter116/uk-motor-insurance-dslm) owns model experiments, Kaggle integration, aggregate evaluation and presentations.

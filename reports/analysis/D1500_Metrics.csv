@@ -1,0 +1,9 @@
+dataset,condition,correctness_percent,correctness_credits,scored_answers,balanced_abstention_percent,correct_refusals_of_9,false_refusals_of_67,parse_count_of_76
+D1000,Base,18.42,14,76,45.44,2,21,28
+D1000,Base + RAG,58.77,33.5,57,60.36,2,1,57
+D1000,SFT,15.13,11.5,76,54.15,8,54,68
+D1000,SFT + RAG,62.69,42,67,83.67,7,7,73
+D1500,Base,15.75,11.5,73,45.44,2,21,28
+D1500,Base + RAG,46.38,32,69,60.36,2,1,57
+D1500,SFT,12.5,9.5,76,45.19,8,66,74
+D1500,SFT + RAG,45.83,33,72,83.25,8,15,75

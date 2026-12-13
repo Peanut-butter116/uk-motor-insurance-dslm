@@ -29,13 +29,13 @@ def run():
               'scratch_dataset': SCRATCH, 'status': 'BLOCKED'}
     try:
         import importlib.metadata
-        report['kaggle_version'] = importlib.metadata.version('kaggle')
         # Only the presence of the SDK-supported notebook credential is inspected.
         token_path = os.environ.get('KAGGLE_API_V1_TOKEN')
         report['native_token_file_available'] = bool(token_path and Path(token_path).is_file())
         if not report['native_token_file_available']:
             report['blocked_at'] = 'notebook_native_token_unavailable'
             return report
+        report['kaggle_version'] = importlib.metadata.version('kaggle')
         from kaggle import api
         from kagglesdk.datasets.types.dataset_api_service import ApiGetDatasetRequest
         def info(dataset):

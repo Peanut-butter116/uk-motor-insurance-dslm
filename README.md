@@ -1,140 +1,140 @@
-# Small Language Models for UK Motor Insurance Policy-Grounded Question Answering
+# UK motor insurance policy-grounded question answering
 
-**Tech Mahindra Makers Lab · D1000 experiment · presentation: 3 November 2026**
+**Main research repository** | Sijia He | Tech Mahindra Makers Lab, London
 
-Can relatively small language models answer UK motor insurance questions reliably, and how do supervised fine-tuning (SFT) and retrieval-augmented generation (RAG) affect correctness, grounding and refusal behaviour?
+This Tech Mahindra Makers Lab project studies whether a small language model can answer UK motor insurance questions from retrieved policy wording and refuse when the wording is insufficient. At each temperature, the automated review confirmed **37 fully correct and supported answers out of 67 answerable questions (55.2%)**. Only 32 questions met both criteria at both temperatures. At the selected setting of 0.5, the model also declined six of nine unanswerable questions.
 
-**Latest verified evaluation snapshot: private checkpoint v444 — PARTIAL, 833/912 valid semantic judgements (91.3%).** All 912 model responses and three trained adapters are saved and verified. Of the 79 missing semantic judgements, **76 exhausted Gemini’s existing validation-attempt bound; 3 are quarantined**. Four protected transport-uncertain requests are retained, including one response already covered by a historical valid vote. No unknown request is replayed or reassigned. This is not a completed 912-response semantic evaluation.
+## Final deliverables
 
-**Private reporting checkpoint v445** independently preserves the same 833 judged responses plus refreshed canonical tables and figures. The figure/table provenance is verified evaluation snapshot 444; checkpoint 445 adds reporting artifacts, not new votes.
+Sijia He prepared these three editable documents for the Tech Mahindra Makers Lab internship. Open a filename and select **Download raw file** on GitHub to read it in Word or PowerPoint.
 
-The D1000 findings below supersede the October 20 interim experiment as this repository’s primary results. Historical data, protocols and evidence remain preserved under [Historical experiments](#historical-experiments).
+| File | When to use it |
+| --- | --- |
+| [TechM_Presentation.pptx](deliverables/TechM_Presentation.pptx) | Start here for the project overview. The 15 main slides cover the use case, training, evaluation, demo and recommendations. Use Presenter View for the embedded notes and the four appendix slides for detailed comparisons. |
+| [TechM_White_Paper.docx](deliverables/TechM_White_Paper.docx) | Read Sections 1–4 for the research question, related work, datasets and methods. Sections 5–9 compare models, training sets, retrieval, temperature and the Qwen checker. Section 10 discusses limitations and conclusions. Appendix A explains how to reconstruct the measures. |
+| [TechM_Internship_Report.docx](deliverables/TechM_Internship_Report.docx) | Read this one-page reflection for Sijia’s contributions, what she learnt from the experiments and acknowledgements to her mentors and the Makers Lab team. |
 
-## Research questions and conditions
+## Start here
 
-The frozen 76-question benchmark is reused across three completed model families and four conditions: **3 × 4 × 76 = 912 responses**. It contains 67 answerable and nine unanswerable questions. The same retrieved passages are used in the two RAG arms. No benchmark-based model selection is permitted.
+| What you want to do | Start with |
+| --- | --- |
+| Understand the project | [Final documents](#final-deliverables), then the [experiment index](#reproduce-an-experiment) |
+| Trace the figures | [Evidence by finding](#find-the-evidence), [White paper plots](reports/analysis/figures/), [130-row results register](reports/analysis/TechM_Evidence_Register.csv) and [data catalogue](data/README.md) |
+| Check the training data | [Source history](docs/dataset_sources.md), [frozen question schema](data/gold/SCHEMA.md), [training split and private assets](REPRODUCE.md) |
+| Run a local check | [Two fictional records](#clean-checkout-walkthrough) or the [private batch guide](#run-a-larger-private-dataset) |
+| Review earlier experiments | [October baseline](experiments/2026-10-20/README.md), [D1000 report](D1000.md), [D1500 results](reports/analysis/D1500_Metrics.csv), [D2000 review](reports/d2000_ministral3b_evaluation/) |
+| Try the website | [Saved examples](https://peanut-butter116.github.io/insurance-dslm-demo/), [76-question viewer](https://peanut-butter116.github.io/insurance-dslm-demo/test-set.html), [user manual](https://peanut-butter116.github.io/insurance-dslm-demo/handover.html) |
 
-| Condition | Student weights | Student-visible policy evidence |
-|---|---|---|
-| Base | Pinned instruct model | None |
-| Base + RAG | Same base model | Fixed retrieved passages |
-| SFT | QLoRA-adapted model | None |
-| SFT + RAG | Same adapted model | The same fixed passages |
+## How to interpret the results
 
-## Dataset and training
+The evaluated demo configuration used D2000 Ministral-3B with supervised fine-tuning and retrieval, temperature 0.5 and the optional Qwen checker disabled. GitHub Pages replays saved material. New questions require the private runtime.
 
-D1000 contains **1,000 source QA records: 462 independently verified and 538 explicitly unverified**. This is mixed-quality data, not 1,000 verified training examples. Only **834 eligible converted records** entered the frozen split: **751 training / 83 validation**. The split is grouped, seed 0, for validation logging; the fixed final training epoch is used. Human review remains uncompleted. [Dataset export and training audit](cloud/d1000/README.md).
+| Automated assessment | 0.5 | 0.8 |
+| --- | ---: | ---: |
+| Fully correct among the 60 attempted at both settings | 39/60 | 39/60 |
+| Fully correct among all answerable questions | 39/67 | 42/67 |
+| Fully correct and fully supported | 37/67 | 37/67 |
+| False refusals on answerable questions | 7/67 | 2/67 |
+| Correct refusals on unanswerable questions | 6/9 | 5/9 |
 
-QLoRA retains NF4/double quantisation, LoRA rank 16, alpha 32, dropout 0.05, learning rate 1e-4, two epochs, batch size 1, accumulation 8 and a 2,048-token training budget. Generation is greedy, seed 0, up to 700 new tokens within an 8,192-token total budget. Targets and evidence are not silently truncated. The frozen benchmark is excluded from training/selection. [Exact model revisions and configuration](cloud/d1000/config.json).
+At 0.8, five additional questions received answers. Two were fully correct with full support, one was correct with partial support and two were incorrect. On the shared questions, the joint count fell from 37 to 35. The two additional supported answers brought it back to 37. The offline checker blocked one of 18 known problem answers. It passed all 14 factual errors.
 
-## Model completion
+These are archived, single-seed results. Eight shared pairs still have unresolved correctness grades. The nine-question review queue and the small unanswerable set limit interpretation. A [separate punctuation sensitivity check](reports/d2000_ministral3b_evaluation/refusal_scoring_sensitivity.md) reports one additional correct refusal at 0.5. Until both saved runs are rescored together, keep the historical comparison intact. The sensitivity check does not change the correctness grades.
 
-| Model family | Exact student checkpoint | D1000 status |
-|---|---|---|
-| Qwen2.5-3B | `Qwen/Qwen2.5-3B-Instruct` | Adapter verified; all four conditions, 304 responses saved |
-| Ministral-3B | `unsloth/Ministral-3-3B-Instruct-2512-bnb-4bit` | Adapter verified; all four conditions, 304 responses saved |
-| SmolLM2-1.7B | `HuggingFaceTB/SmolLM2-1.7B-Instruct` | Adapter verified; all four conditions, 304 responses saved |
-| DeepSeek-R1-Distill-Qwen-1.5B | `deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B` | **Unavailable:** prompt-prefix masking incompatibility; four conditions N/A |
+## Repository map
 
-The D1000 Qwen3B and Unsloth Ministral checkpoints are distinct from the separate October 20 Qwen1.5B/official-Ministral screening population. No DeepSeek result is inferred or fabricated.
+| Location | Contents |
+| --- | --- |
+| [deliverables/](deliverables/) | Final report, white paper and presentation |
+| [data/](data/README.md) and [docs/](docs/) | Dataset versions, access, provenance, schema and historical protocols |
+| [cloud/](cloud/) | Hosted data generation, training and evaluation jobs. Start with [REPRODUCE.md](REPRODUCE.md) before staging any notebook. |
+| [src/](src/), [configs/](configs/) and [train/](train/) | Policy ingestion, retrieval, settings and training utilities |
+| [experiments/](experiments/), [eval/](eval/) and [research_lab/](research_lab/) | Experiment code, refusal and citation checks, dataset eligibility and review imports |
+| [reports/](reports/) | Aggregate data, audit scripts, prompts, figures and result tables |
+| [scripts/](scripts/) and [tests/](tests/) | Private batch CLI, analysis tools and automated regression tests |
+| [archive/](archive/) | Earlier frozen research records |
 
-## Evaluation protocol and coverage
+The [website repository](https://github.com/Peanut-butter116/insurance-dslm-demo) maintains the web interface, public examples, replay and deployment tooling. Research changes and final documents belong here. The [handover notes](docs/handover.md) explain the migration and the remaining verification work.
 
-The owner-authorised **`d1000-single-judge-fast-v1`** protocol requires one valid semantic judgement per response. Original judges: Groq `openai/gpt-oss-120b` and Gemini `gemini-3.5-flash-lite`; both passed all nine unchanged fictional calibration cases. Historical ties use Groq first; otherwise an existing valid vote is reused. Existing votes, the frozen rubric, citation validation and request journals are retained. No new paired-judgement collection or cross-judge agreement analysis is performed.
+## Reproduce an experiment
 
-There are **75 Groq and 806 Gemini saved votes**, including 48 historical overlaps. Deterministic selection uses **75 Groq + 758 Gemini = 833** responses. These are mixed-provider single-judge descriptive results, not dual-judge consensus or human-reviewed accuracy. A Gemini3.1 fallback failed calibration (8/9) and contributes **zero** research votes.
+Run the commands below from the root of this repository unless a row says otherwise. A staging command builds job files locally. The [execution guide](REPRODUCE.md) gives input versions, Kaggle launch instructions, and the distinction between original workers, private inputs and unavailable source.
 
-Every accepted semantic result passes the original schema, score/null constraints, citation occurrence and verbatim-span validation. Missing scores remain missing. Deterministic refusal/citation/parse metrics use all saved responses independently of semantic API availability. Strict journal and cache identities, archive hash, 80-file preservation manifest, all 912 responses, adapters and writer lease were reverified before aggregation.
+| Experiment | Python entry point and command | Inputs and compute | Output |
+| --- | --- | --- | --- |
+| D1000 export and original training | [Export](cloud/d1000/export.py), [stager](cloud/d1000/stage.py), [training worker](cloud/d1000/train_worker.py). `python -m cloud.d1000.stage --output "$RUN_DIR/d1000"` | Private D1000 inputs, frozen evaluation and migration manifests. GPU for training. | Validated export, adapter and historical predictions. |
+| D1500 source validation and reviewed training | [Source audit](cloud/d1500_reproduction/audit.py), [tokenisation checks](cloud/d1500_reproduction/tokenisation.py), [release](cloud/d1500_reproduction/release.py), [GPU coordinator](cloud/d1500_reproduction/gpu_coordinator.py). In the private runtime run `python -c 'from cloud.d1500_reproduction.audit import main; main()'` for the read-only source audit. | Private D1500 source v1, historical D1000 archive and frozen split. The completed training job also needs the reviewed release, checkpoint store and GPU. | Source and tokenisation reconciliation, then the historical 1,221-train/83-validation adapter and predictions. |
+| D2000 export, training and verification | [Export](cloud/d2000_training/prepare.py), [stager](cloud/d2000_training/stage.py), [trainer](cloud/d2000_training/train.py), [leakage check](cloud/d2000_training/leakage.py), [verification](cloud/d2000_training/verify.py). `python -m cloud.d2000_training.stage "$RUN_DIR/d2000-export"` | D1000 source v1, D2000 source v4, D1000 result archive v445. The completed recipe used a Kaggle T4. | Export manifest, adapter, checkpoint and reload receipts. |
+| D1000 to D2000 source topics | [Source inventory](reports/d1000_d2000_distribution_audit/source_inventory.py), [closed-choice scorer](reports/d1000_d2000_distribution_audit/topic_closed_choice.py). In the offline CPU notebook: `python reports/d1000_d2000_distribution_audit/topic_closed_choice.py`. | D1000 v1 and D2000 v4, pinned Qwen weights and offline wheels. | Aggregate [topic distribution](reports/d1000_d2000_distribution_audit/topic_distribution_closed_choice.csv). |
+| Policy retrieval and prompt assembly | [Index builder](src/ingest.py), [retrieval and prompts](src/rag.py). `python -m src.ingest` in the authorised research workspace. | Approved policy PDFs, Nomic embedding service and private Chroma directory. BGE reranking for a new batch. | Private chunks and retrieval index. The matched benchmark uses frozen passages. |
+| Baseline and matched evaluation | [Historical D1000 evaluation](cloud/d1000/evaluation_only.py), [matched inference](cloud/d2000_evaluation/infer.py), [deterministic scorer](cloud/d2000_evaluation/score.py). `python -m cloud.d2000_evaluation.stage "$RUN_DIR/matched"` | Archived D1000/D2000 adapters, pinned base model, test manifest and original retrieval. GPU inference, CPU deterministic scoring. | Predictions, parse and citation-resolution checks, refusal counts and scoring receipts. |
+| Paired D2000 temperature comparison | [Temperature worker](cloud/d2000_evaluation/temperature.py), [stager](cloud/d2000_evaluation/stage_temperature.py). `python -m cloud.d2000_evaluation.stage_temperature "$RUN_DIR/temperature"` | Saved 0.5 output and exact prompts and passages, selected D2000 adapter and private GPU. | 76 new 0.8 predictions and [paired refusal, parsing and citation counts](reports/d2000_ministral3b_evaluation/paired_temperature_comparison.csv). |
+| Evidence support and blinded correctness | [Evidence grader](cloud/d2000_evaluation/evidence_grade.py), [blinded second review](cloud/d2000_evaluation/shared_correctness.py), [stager](cloud/d2000_evaluation/stage_shared_correctness.py). `python -m cloud.d2000_evaluation.stage_shared_correctness "$RUN_DIR/review" "$ORIGINAL_GRADE_RECEIPT" "$CATCHUP_RECEIPT"` | Both saved outputs, references, applicable wording, original grades and approved private GPU grader. | Private paired grades, nine-case human-review queue and [aggregate judgments](reports/d2000_ministral3b_evaluation/shared_correctness_aggregate.json). |
+| Qwen post-generation check | [Decision worker](cloud/d2000_evaluation/qwen_postcheck.py), [stager](cloud/d2000_evaluation/stage_qwen_postcheck.py). `python -m cloud.d2000_evaluation.stage_qwen_postcheck "$RUN_DIR/qwen" "$TOPIC_NOTEBOOK_PY"` | Exact 0.5 candidates and passages, private anchors, pinned Qwen and offline CPU wheelhouse. | Private binary decisions, joined to the audit afterwards, and [aggregate outcomes](reports/d2000_ministral3b_evaluation/qwen_postcheck_aggregate.json). |
+| Test browser, private batch and release | [Private browser](cloud/d2000_evaluation/test_set_browser.py), [batch CLI](scripts/handover_batch.py), [handover checks](scripts/check_handover.py). `python -m cloud.d2000_evaluation.stage_test_set_browser "$RUN_DIR/browser"` or from root `python scripts/check_handover.py`. | Private browser needs the matched outputs and baseline receipt. Public checks and fixture need only the checkout. | Browser with private evidence mapping, batch receipts and aggregate checks. |
 
-## Latest verified results — provisional / PARTIAL
+### Clean-checkout walkthrough
 
-| Model | Condition | Correctness¹ | Judged / 76 | Balanced abstention² | Citation support³ | Citation-ID resolution | Parse⁴ | False refusal² |
-|---|---|---:|---:|---:|---:|---:|---:|---:|
-| Qwen2.5-3B | Base | 13.2% | 76/76 | 49.3% | N/A | N/A | 25.0% | 1.5% |
-| Qwen2.5-3B | Base + RAG | 46.9% | 64/76 | 50.0% | 57.2% | 88.9% | 69.7% | 0.0% |
-| Qwen2.5-3B | SFT | 20.3% | 74/76 | 50.0% | N/A | N/A | 43.4% | 0.0% |
-| Qwen2.5-3B | SFT + RAG | 45.2% | 63/76 | 58.9% | 75.4% | 92.4% | 92.1% | 4.5% |
-| Ministral-3B | Base | 18.4% | 76/76 | 45.4% | N/A | N/A | 36.8% | 31.3% |
-| Ministral-3B | Base + RAG | 58.8% | 57/76 | 60.4% | 91.4% | 81.2% | 75.0% | 1.5% |
-| Ministral-3B | SFT | 15.1% | 76/76 | 54.1% | N/A | N/A | 89.5% | 80.6% |
-| Ministral-3B | SFT + RAG | 62.7% | 67/76 | 83.7% | 90.5% | 100.0% | 96.1% | 10.4% |
-| SmolLM2-1.7B | Base | 9.3% | 75/76 | 50.0% | N/A | N/A | 15.8% | 0.0% |
-| SmolLM2-1.7B | Base + RAG | 20.0% | 70/76 | 50.0% | N/A | 100.0% | 1.3% | 0.0% |
-| SmolLM2-1.7B | SFT | 14.7% | 75/76 | 50.0% | N/A | N/A | 9.2% | 0.0% |
-| SmolLM2-1.7B | SFT + RAG | 40.0% | 60/76 | 48.5% | 66.7% | 83.3% | 71.1% | 3.0% |
+Use Python 3.12. From a new checkout, prepare and inspect two fictional records. The fixture exercises the actual prompt builder, refusal detector and citation resolver without model weights or network calls after dependency setup.
 
-¹ Mean rubric score (0 / 0.5 / 1), conditional on valid non-null semantic judgements; missing is not zero. See canonical table for score sums, denominators and conditional bootstrap intervals.
-² Deterministic metrics use all 76 saved responses: 67 answerable and 9 unanswerable. Balanced abstention = ½(answerable non-refusal rate + unanswerable refusal rate).
-³ Citation support uses only supplied, scored citation occurrences; denominators vary. No-RAG is N/A. SmolLM Base+RAG has one resolving ID but zero scored support occurrences, so support is N/A.
-⁴ The inherited parse metric recognises a refusal or a parseable citation. It is **not** a measure of structured JSON generation compliance.
+```sh
+git clone https://github.com/Peanut-butter116/uk-motor-insurance-dslm.git
+cd uk-motor-insurance-dslm
+python3 -m venv .venv
+. .venv/bin/activate
+python -m pip install pytest
+python -m pytest tests/ -q
+python scripts/check_handover.py
 
-DeepSeek’s four conditions are unavailable (N/A), excluded from the 912-response population.
-
-
-### Findings supported by this snapshot
-
-- **RAG raises observed correctness in each model family, with and without SFT** in this snapshot. Semantic coverage differs between arms; these are observed-subset comparisons, not unbiased population effects.
-- **Highest observed correctness: Ministral-3B SFT + RAG, 62.7%** (42 rubric score points / 67 judged questions; conditional question-bootstrap interval 52.2%–72.4%). Its balanced abstention is 83.7% across all 76 saved answers. This is an observed ranking, not a statistically established universal winner.
-- **SFT is not a uniform correctness improvement.** Qwen2.5-3B Base→SFT: 13.2%→20.3%; Qwen2.5-3B Base + RAG→SFT + RAG: 46.9%→45.2%; Ministral-3B Base→SFT: 18.4%→15.1%; SmolLM2-1.7B Base + RAG→SFT + RAG: 20.0%→40.0%. [Paired common-question sensitivity analysis](reports/d1000_final/sft_effects.json) reports matched-question deltas and intervals separately.
-- **Refusal sensitivity can hide over-refusal.** Ministral SFT refuses 8/9 unanswerable questions but also 54/67 answerable ones (80.6% false refusal). With RAG this becomes 7/9 appropriate refusals and 7/67 false refusals; balanced abstention is 83.7%.
-- **Citation matching is not semantic support.** Ministral SFT+RAG resolves 71/71 IDs, while its available semantic citation-support mean is 90.5% across 58 scored occurrences. SmolLM Base+RAG has only one resolving ID and zero scored support occurrences; its resolution is not a grounding-reliability finding.
-- **Lowest observed correctness: SmolLM2-1.7B Base, 9.3% (75/76 judged).** A balanced-abstention score of 50% can result from answering every question and refusing none.
-
-## Presentation figures
-
-All figures are 16:9, exported as4800×2700 PNG, editable vector SVG and vector PDF. Values come from the canonical aggregate table; no manually transcribed plot values are used.
-
-![D1000 semantic correctness](reports/d1000_final/figures/01_semantic_correctness.png)
-
-![D1000 coverage](reports/d1000_final/figures/05_coverage.png)
-
-| Figure | Intended slide | PNG / SVG / PDF |
-|---|---|---|
-| 1. Semantic correctness | Main model/condition comparison, score coverage and conditional intervals | [PNG](reports/d1000_final/figures/01_semantic_correctness.png) · [SVG](reports/d1000_final/figures/01_semantic_correctness.svg) · [PDF](reports/d1000_final/figures/01_semantic_correctness.pdf) |
-| 2. SFT effect | Positive and negative Base→SFT changes, with/without RAG | [PNG](reports/d1000_final/figures/02_sft_effect.png) · [SVG](reports/d1000_final/figures/02_sft_effect.svg) · [PDF](reports/d1000_final/figures/02_sft_effect.pdf) |
-| 3. Refusal behaviour | Appropriate refusal, false refusal and their balanced score | [PNG](reports/d1000_final/figures/03_refusal_abstention.png) · [SVG](reports/d1000_final/figures/03_refusal_abstention.svg) · [PDF](reports/d1000_final/figures/03_refusal_abstention.pdf) |
-| 4. Citation reliability | Metadata resolution versus semantic evidence support | [PNG](reports/d1000_final/figures/04_citation_reliability.png) · [SVG](reports/d1000_final/figures/04_citation_reliability.svg) · [PDF](reports/d1000_final/figures/04_citation_reliability.pdf) |
-| 5. Coverage | Valid, missing and quarantined responses across 12 conditions | [PNG](reports/d1000_final/figures/05_coverage.png) · [SVG](reports/d1000_final/figures/05_coverage.svg) · [PDF](reports/d1000_final/figures/05_coverage.pdf) |
-| 6. Results heatmap | Compact overview with N/A and semantic sample sizes | [PNG](reports/d1000_final/figures/06_results_heatmap.png) · [SVG](reports/d1000_final/figures/06_results_heatmap.svg) · [PDF](reports/d1000_final/figures/06_results_heatmap.pdf) |
-
-[Slide-ready presentation summary](reports/d1000_final/presentation_summary.md) · [Reporting guide](reports/d1000_final/README.md).
-
-## Reproduction
-
-Public reporting requires only aggregate results. Raw QA, policy wording, reference answers, model responses, adapter weights, vote journals and quota entries remain private.
-
-```bash
-python -m pip install -r reports/d1000_final/requirements.txt
-python scripts/build_d1000_results.py
-python scripts/plot_d1000_results.py
-python scripts/render_d1000_readme.py
-python -m pytest -q tests/test_d1000_reporting.py
+RUN_DIR="$(mktemp -d)"
+cat > "$RUN_DIR/questions.jsonl" <<'JSONL'
+{"id":"sample-01","question":"When does the fictional cover pay for glass repair?","persona":"end_user"}
+{"id":"sample-02","question":"Does the fictional policy cover rental motorbikes?"}
+JSONL
+cat > "$RUN_DIR/contexts.jsonl" <<'JSONL'
+{"qid":"sample-01","chunks":[{"id":"sample-glass","text":"Fictional cover pays for glass chip repair after an approved claim.","meta":{"insurer":"Example Mutual","doc_short":"Sample Motor","filename":"sample-motor.pdf","section_id":"G1","section_title":"Glass repair","page":1}}]}
+{"qid":"sample-02","chunks":[]}
+JSONL
+cat > "$RUN_DIR/responses.jsonl" <<'JSONL'
+{"qid":"sample-01","answer":"After an approved claim. [Example Mutual, Sample Motor, G1, p.1]","final_answer_present":true}
+{"qid":"sample-02","answer":"This isn't addressed in the policy wording I have \u2014 please refer to a policy handler.","final_answer_present":true}
+JSONL
+python scripts/handover_batch.py --research-root . prepare \
+  --questions "$RUN_DIR/questions.jsonl" --contexts "$RUN_DIR/contexts.jsonl" --output "$RUN_DIR/bundle"
+python scripts/handover_batch.py --research-root . inspect \
+  --bundle "$RUN_DIR/bundle" --responses "$RUN_DIR/responses.jsonl"
 ```
 
-The input [verified_aggregates.json](reports/d1000_final/verified_aggregates.json) was generated inside the approved private Colab VM from the independently readback archive. The canonical [metrics_summary.json](reports/d1000_final/metrics_summary.json) and [CSV](reports/d1000_final/metrics_summary.csv) contain model, condition, metric, value, numerator, denominator, coverage, uncertainty and checkpoint provenance. [Coverage/provenance](reports/d1000_final/coverage_summary.json), [figure hashes](reports/d1000_final/figures/manifest.json) and the cloud-only [aggregate builder](cloud/single_judge_fast/reporting.py) make regeneration traceable. Private runtime aggregation requires approved credentials and a stopped, exclusively leased coordinator; the local scripts make no API calls.
+Expect `Prepared 2 private tasks`, then `responses: 2`, `refusals: 1`, `parsed: 2`, `citations: 1`, and `citations_resolved: 1`. Correctness and semantic support are unscored. Citation resolution means a citation identifies a supplied passage.
 
-Evaluation/training modules remain in [cloud/d1000](cloud/d1000/README.md); secure Colab restoration in [cloud/recovery_v1](cloud/recovery_v1/README.md); single-judge continuation in [cloud/single_judge_fast](cloud/single_judge_fast/README.md). Reporting does not start training, inference or generation. Do not use Run all on historical cloud notebooks.
+### Run a larger private dataset
 
-## Limitations and remaining work
+Use the schemas above with one stable, unique question ID per row and the same ID as `qid` in the contexts file. Supply up to six ordered passages per question, using the illustrated metadata fields. For fresh retrieval use `--index "$PRIVATE_INDEX"` in place of `--contexts`, after building the Chroma index and starting the original embeddings and reranking dependencies. The [execution guide](REPRODUCE.md#new-private-batches) identifies those dependencies and where to obtain the matched runtime receipt, config and adapter. Set the variables below to paths in the private GPU environment, outside the Git checkout.
 
-This snapshot is **PARTIAL**, not fully judged or eligible-complete. 76 currently missing responses exhausted Gemini’s bounded validation attempts; 3 unjudged responses are protected by unknown outcomes. Missingness is concentrated in RAG conditions and may bias semantic comparisons. A valid judge record is not the same as factual ground truth. There is no completed human review, no multi-seed training uncertainty and no independent human/judge agreement assessment. Conditional bootstrap intervals do not account for judge disagreement or missingness and are not evidence of significant universal model differences.
+```sh
+python scripts/handover_batch.py --research-root . prepare \
+  --questions "$PRIVATE_DIR/questions.jsonl" --contexts "$PRIVATE_DIR/contexts.jsonl" --output "$PRIVATE_DIR/bundle"
+python scripts/handover_batch.py --research-root . run \
+  --bundle "$PRIVATE_DIR/bundle" --runtime-receipt "$D2000_INFERENCE_RECEIPT" \
+  --adapter "$D2000_ADAPTER" --config "$D2000_CONFIG" --output "$PRIVATE_DIR/generated"
+python scripts/handover_batch.py --research-root . inspect \
+  --bundle "$PRIVATE_DIR/bundle" --responses "$PRIVATE_DIR/generated/predictions/d2000/responses.jsonl"
+```
 
-D1000 mixes verified and unverified source examples, and only its eligible converted subset was used. The frozen test has 76 questions, including only 9 unanswerable items. Citation-support denominators are scored occurrences, whereas resolution uses all emitted IDs; they must not be conflated. The inherited parse metric is citation/refusal recognition rather than JSON structured-output compliance. DeepSeek’s unavailable arm remains N/A.
+The worker verifies the adapter and effective decoding parameters. It saves predictions and runtime receipts privately. Keep benchmark inputs, model weights, original policy extracts, indices, references, grades and credentials in the authorised environment. Adding an illustrative example to the public site is a separate editorial change.
 
-All four unknown requests and quota reservations are preserved. The original calibrated Groq continuation ran after the recorded 18:40:33UTC boundary and added **eight valid judgements**, independently persisted and read back. It then stopped on a provider error with zero active calls; the safe terminal output does not identify the exact error category. No restart or additional judge request was made during reporting. Gemini’s known-invalid bounds and failed third-model calibration remain unchanged. [Current run receipt](reports/d1000_final/run_receipt.json).
+## Find the evidence
 
-The historical capacity audit at snapshot 427 found 19 non-quarantined tasks fitting Groq’s 8,000-token/minute reservation limit and 65 exceeding it. This is historical capacity, not a claim of currently usable work. At terminal snapshot 444, 76 non-quarantined responses remain missing and three are quarantined. The final conservative ledger is available in the coverage report; server remaining quota is not independently known. No prompt was truncated and no attempt bound reset. [Historical capacity audit](reports/d1000_final/capacity_audit.json).
+Kaggle links in this table require sign-in and explicit access to the named job. The public aggregate extracts omit row-level material.
 
-## Private research assets
+| Finding | Public code and result | Private evidence |
+| --- | --- | --- |
+| Matched baseline covers 76 questions, 67 answerable and 9 unanswerable. At 0.5, 7/67 false refusals, 6/9 correct refusals, 70/76 parsed and 85/91 citations resolved. | [Scorer](cloud/d2000_evaluation/score.py) · [Paired metric CSV](reports/d2000_ministral3b_evaluation/paired_temperature_comparison.csv) | [Matched predictions and receipt](https://www.kaggle.com/code/scarletthe0116/d2000-matched-temperature-evaluation/output) |
+| At 0.8, 2/67 false refusals, 5/9 correct refusals, 66/76 parsed and 93/94 citations resolved. This was a paired single-seed experiment. | [Temperature worker](cloud/d2000_evaluation/temperature.py) · [Paired metric CSV](reports/d2000_ministral3b_evaluation/paired_temperature_comparison.csv) | [Temperature comparison](https://www.kaggle.com/code/scarletthe0116/d2000-paired-temperature-sft-rag/output) |
+| An automated review confirmed 39/67 fully correct at 0.5 and 42/67 at 0.8. Both had 37/67 fully correct and fully policy-supported. Each had 39/60 fully correct among questions answered at both settings. Eight shared pairs still had an unverifiable verdict. | [Blinded second review](cloud/d2000_evaluation/shared_correctness.py) · [Correctness aggregate](reports/d2000_ministral3b_evaluation/shared_correctness_aggregate.json) | [Paired evidence grades](https://www.kaggle.com/code/scarletthe0116/d2000-paired-temperature-evidence-regrade/output) · [Latest blinded review and nine-case queue](https://www.kaggle.com/code/scarletthe0116/d2000-shared-temperature-correctness/output) |
+| On 63 candidates at 0.5, Qwen flagged 1/18 known incorrect or unsupported answers, preserved 37/37 confirmed correct and supported answers, and passed all 14 confirmed incorrect answers. These comparisons use the automated audit grades. | [Post-check scorer](cloud/d2000_evaluation/qwen_postcheck.py) · [Frozen rule](reports/d2000_ministral3b_evaluation/QWEN_POSTCHECK_PROMPT.md) · [Qwen aggregate](reports/d2000_ministral3b_evaluation/qwen_postcheck_aggregate.json) | [Decision-model output and policy examples](https://www.kaggle.com/code/scarletthe0116/d2000-qwen-postcheck/output) |
+| Closed-choice topic scoring covered all 1,988 unique source records. These are LLM-assigned topics with semantic accuracy unmeasured. | [Topic scorer](reports/d1000_d2000_distribution_audit/topic_closed_choice.py) · [Aggregate topic CSV](reports/d1000_d2000_distribution_audit/topic_distribution_closed_choice.csv) | [Source audit notebook](https://www.kaggle.com/code/scarletthe0116/motor-d1000-d2000-source-mix-audit/output) |
 
-Authorised account access is required; no private records are embedded in this repository.
+The inherited parse rule counts a recognised refusal or at least one parseable citation. Correctness assesses the policy answer. Support assesses whether the supplied passages justify its material claims. Refusal behaviour is measured against benchmark answerability. Keep these denominators and the unresolved grades visible when citing results.
 
-- [Private D1000 training export](https://www.kaggle.com/datasets/scarletthe0116/uk-motor-qa-d1000-training/versions/1).
-- [Private frozen evaluation assets](https://www.kaggle.com/datasets/scarletthe0116/uk-motor-frozen-evaluation-v2/versions/1).
-- [Private results checkpoint 444](https://www.kaggle.com/datasets/scarletthe0116/uk-motor-d1000-models-results/versions/444).
-- [Private CPU Colab evaluation](https://colab.research.google.com/drive/1g_rir-DPeeoZG3fAqNZxoY_JRXuRcbbD).
-- [Working research PR #2](https://github.com/Peanut-butter116/uk-motor-insurance-dslm/pull/2); no merge is implied by this reporting update.
-
-## Historical experiments
-
-The earlier 409-record interim dataset, October 20 screening results, three-repeat-judge protocol and 21-seed SFT experiments are historical populations, not the current D1000 results. They remain available in [October 20 experiment](experiments/2026-10-20/README.md), [archive index](archive/README.md) and [exact predecessor README snapshots](archive/d1000-predecessor/README.md), with original manifests and hashes preserved. Historical three-vote results have not been overwritten or relabelled as the D1000 single-judge experiment.
+See the [source and execution notes](REPRODUCE.md) for the exact historical stages and known gaps.

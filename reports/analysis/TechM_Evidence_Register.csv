@@ -1,0 +1,131 @@
+﻿Source,Run,Measure,Numerator,Denominator,Percent or score,Unit
+shared_correctness_aggregate.json,t05,all_correctness,39,67,58.209,questions
+shared_correctness_aggregate.json,t08,all_correctness,42,67,62.687,questions
+shared_correctness_aggregate.json,all_correctness,both,35,67,52.239,pairs
+shared_correctness_aggregate.json,all_correctness,only_05,3,67,4.478,pairs
+shared_correctness_aggregate.json,all_correctness,only_08,7,67,10.448,pairs
+shared_correctness_aggregate.json,all_correctness,neither,14,67,20.896,pairs
+shared_correctness_aggregate.json,all_correctness,unresolved,8,67,11.94,pairs
+shared_correctness_aggregate.json,t05,shared_correctness,39,60,65.0,questions
+shared_correctness_aggregate.json,t08,shared_correctness,39,60,65.0,questions
+shared_correctness_aggregate.json,shared_correctness,both,35,60,58.333,pairs
+shared_correctness_aggregate.json,shared_correctness,only_05,3,60,5.0,pairs
+shared_correctness_aggregate.json,shared_correctness,only_08,4,60,6.667,pairs
+shared_correctness_aggregate.json,shared_correctness,neither,10,60,16.667,pairs
+shared_correctness_aggregate.json,shared_correctness,unresolved,8,60,13.333,pairs
+shared_correctness_aggregate.json,t05,all_correct_and_supported,37,67,55.224,questions
+shared_correctness_aggregate.json,t08,all_correct_and_supported,37,67,55.224,questions
+shared_correctness_aggregate.json,all_correct_and_supported,both,32,67,47.761,pairs
+shared_correctness_aggregate.json,all_correct_and_supported,only_05,4,67,5.97,pairs
+shared_correctness_aggregate.json,all_correct_and_supported,only_08,5,67,7.463,pairs
+shared_correctness_aggregate.json,all_correct_and_supported,neither,19,67,28.358,pairs
+shared_correctness_aggregate.json,all_correct_and_supported,unresolved,7,67,10.448,pairs
+shared_correctness_aggregate.json,t05,shared_correct_and_supported,37,60,61.667,questions
+shared_correctness_aggregate.json,t08,shared_correct_and_supported,35,60,58.333,questions
+shared_correctness_aggregate.json,shared_correct_and_supported,both,32,60,53.333,pairs
+shared_correctness_aggregate.json,shared_correct_and_supported,only_05,4,60,6.667,pairs
+shared_correctness_aggregate.json,shared_correct_and_supported,only_08,3,60,5.0,pairs
+shared_correctness_aggregate.json,shared_correct_and_supported,neither,14,60,23.333,pairs
+shared_correctness_aggregate.json,shared_correct_and_supported,unresolved,7,60,11.667,pairs
+shared_correctness_aggregate.json,t05,added_correctness,0,5,0.0,questions
+shared_correctness_aggregate.json,t08,added_correctness,3,5,60.0,questions
+shared_correctness_aggregate.json,added_correctness,both,0,5,0.0,pairs
+shared_correctness_aggregate.json,added_correctness,only_05,0,5,0.0,pairs
+shared_correctness_aggregate.json,added_correctness,only_08,3,5,60.0,pairs
+shared_correctness_aggregate.json,added_correctness,neither,2,5,40.0,pairs
+shared_correctness_aggregate.json,added_correctness,unresolved,0,5,0.0,pairs
+paired_temperature_comparison.csv,t05,false_refusals,7,67,10.448,questions
+paired_temperature_comparison.csv,t08,false_refusals,2,67,2.985,questions
+paired_temperature_comparison.csv,t05,correct_refusals,6,9,66.667,questions
+paired_temperature_comparison.csv,t08,correct_refusals,5,9,55.556,questions
+paired_temperature_comparison.csv,t05,parsed,70,76,92.105,questions
+paired_temperature_comparison.csv,t08,parsed,66,76,86.842,questions
+paired_temperature_comparison.csv,t05,citations,85,91,93.407,identifiers
+paired_temperature_comparison.csv,t08,citations,93,94,98.936,identifiers
+qwen_postcheck_aggregate.json,checker,incorrect_only blocked,0,9,0.0,candidates
+qwen_postcheck_aggregate.json,checker,unsupported_only blocked,1,4,25.0,candidates
+qwen_postcheck_aggregate.json,checker,both blocked,0,5,0.0,candidates
+qwen_postcheck_aggregate.json,baseline,fully_correct,39,67,58.209,questions
+qwen_postcheck_aggregate.json,baseline,fully_correct_supported,37,67,55.224,questions
+qwen_postcheck_aggregate.json,baseline,correct_refusals,6,9,66.667,questions
+qwen_postcheck_aggregate.json,baseline,false_refusals,7,67,10.448,questions
+qwen_postcheck_aggregate.json,baseline,known problems shown,18,76,23.684,questions
+qwen_postcheck_aggregate.json,after,fully_correct,39,67,58.209,questions
+qwen_postcheck_aggregate.json,after,fully_correct_supported,37,67,55.224,questions
+qwen_postcheck_aggregate.json,after,correct_refusals,7,9,77.778,questions
+qwen_postcheck_aggregate.json,after,false_refusals,7,67,10.448,questions
+qwen_postcheck_aggregate.json,after,known problems shown,17,76,22.368,questions
+qwen_postcheck_aggregate.json,checker,show,62,63,98.413,candidates
+qwen_postcheck_aggregate.json,checker,blocked,1,63,1.587,candidates
+qwen_postcheck_aggregate.json,checker,problems caught,1,18,5.556,candidates
+qwen_postcheck_aggregate.json,checker,incorrect caught,0,14,0.0,candidates
+qwen_postcheck_aggregate.json,checker,joint successes kept,37,37,100.0,candidates
+model_summary.csv,qwen3b Base,over_refusals,1,67,1.493,questions
+model_summary.csv,qwen3b Base,correct_refusals,0,9,0.0,questions
+model_summary.csv,qwen3b Base,parse_rate,19,76,25.0,questions
+model_summary.csv,qwen3b Base,balanced_abstention,,,0.4925373134328358,score 0–1. Raw citation counts unavailable in matrix
+model_summary.csv,qwen3b Base + RAG,over_refusals,0,67,0.0,questions
+model_summary.csv,qwen3b Base + RAG,correct_refusals,0,9,0.0,questions
+model_summary.csv,qwen3b Base + RAG,parse_rate,53,76,69.737,questions
+model_summary.csv,qwen3b Base + RAG,balanced_abstention,,,0.5,score 0–1. Raw citation counts unavailable in matrix
+model_summary.csv,qwen3b Base + RAG,citation_resolution,,,0.8888888888888888,score 0–1. Raw citation counts unavailable in matrix
+model_summary.csv,ministral3b Base,over_refusals,21,67,31.343,questions
+model_summary.csv,ministral3b Base,correct_refusals,2,9,22.222,questions
+model_summary.csv,ministral3b Base,parse_rate,28,76,36.842,questions
+model_summary.csv,ministral3b Base,balanced_abstention,,,0.45439469320066334,score 0–1. Raw citation counts unavailable in matrix
+model_summary.csv,ministral3b Base + RAG,over_refusals,1,67,1.493,questions
+model_summary.csv,ministral3b Base + RAG,correct_refusals,2,9,22.222,questions
+model_summary.csv,ministral3b Base + RAG,parse_rate,57,76,75.0,questions
+model_summary.csv,ministral3b Base + RAG,balanced_abstention,,,0.6036484245439468,score 0–1. Raw citation counts unavailable in matrix
+model_summary.csv,ministral3b Base + RAG,citation_resolution,,,0.8125,score 0–1. Raw citation counts unavailable in matrix
+model_summary.csv,ministral3b SFT,over_refusals,26,67,38.806,questions
+model_summary.csv,ministral3b SFT,correct_refusals,7,9,77.778,questions
+model_summary.csv,ministral3b SFT,parse_rate,36,76,47.368,questions
+model_summary.csv,ministral3b SFT,balanced_abstention,,,0.6948590381426203,score 0–1. Raw citation counts unavailable in matrix
+model_summary.csv,ministral3b SFT + RAG,over_refusals,1,67,1.493,questions
+model_summary.csv,ministral3b SFT + RAG,correct_refusals,3,9,33.333,questions
+model_summary.csv,ministral3b SFT + RAG,parse_rate,58,76,76.316,questions
+model_summary.csv,ministral3b SFT + RAG,balanced_abstention,,,0.6592039800995024,score 0–1. Raw citation counts unavailable in matrix
+model_summary.csv,ministral3b SFT + RAG,citation_resolution,,,0.9253731343283582,score 0–1. Raw citation counts unavailable in matrix
+model_summary.csv,qwen3b SFT,over_refusals,1,67,1.493,questions
+model_summary.csv,qwen3b SFT,correct_refusals,0,9,0.0,questions
+model_summary.csv,qwen3b SFT,parse_rate,23,76,30.263,questions
+model_summary.csv,qwen3b SFT,balanced_abstention,,,0.4925373134328358,score 0–1. Raw citation counts unavailable in matrix
+model_summary.csv,qwen3b SFT + RAG,over_refusals,1,67,1.493,questions
+model_summary.csv,qwen3b SFT + RAG,correct_refusals,0,9,0.0,questions
+model_summary.csv,qwen3b SFT + RAG,parse_rate,67,76,88.158,questions
+model_summary.csv,qwen3b SFT + RAG,balanced_abstention,,,0.4925373134328358,score 0–1. Raw citation counts unavailable in matrix
+model_summary.csv,qwen3b SFT + RAG,citation_resolution,,,0.7857142857142857,score 0–1. Raw citation counts unavailable in matrix
+topic_distribution_closed_choice.csv,D1000 n,own_vehicle_damage_repair,122,1000,12.2,source rows
+topic_distribution_closed_choice.csv,D2000 overall n,own_vehicle_damage_repair,237,1988,11.922,source rows
+topic_distribution_closed_choice.csv,D1000 n,fire_theft_security,95,1000,9.5,source rows
+topic_distribution_closed_choice.csv,D2000 overall n,fire_theft_security,193,1988,9.708,source rows
+topic_distribution_closed_choice.csv,D1000 n,glass_windscreen,10,1000,1.0,source rows
+topic_distribution_closed_choice.csv,D2000 overall n,glass_windscreen,31,1988,1.559,source rows
+topic_distribution_closed_choice.csv,D1000 n,third_party_liability_legal,89,1000,8.9,source rows
+topic_distribution_closed_choice.csv,D2000 overall n,third_party_liability_legal,137,1988,6.891,source rows
+topic_distribution_closed_choice.csv,D1000 n,courtesy_replacement_vehicle,58,1000,5.8,source rows
+topic_distribution_closed_choice.csv,D2000 overall n,courtesy_replacement_vehicle,94,1988,4.728,source rows
+topic_distribution_closed_choice.csv,D1000 n,breakdown_recovery,57,1000,5.7,source rows
+topic_distribution_closed_choice.csv,D2000 overall n,breakdown_recovery,109,1988,5.483,source rows
+topic_distribution_closed_choice.csv,D1000 n,personal_injury_belongings,27,1000,2.7,source rows
+topic_distribution_closed_choice.csv,D2000 overall n,personal_injury_belongings,54,1988,2.716,source rows
+topic_distribution_closed_choice.csv,D1000 n,drivers_vehicles_permitted_use,51,1000,5.1,source rows
+topic_distribution_closed_choice.csv,D2000 overall n,drivers_vehicles_permitted_use,118,1988,5.936,source rows
+topic_distribution_closed_choice.csv,D1000 n,driving_abroad,113,1000,11.3,source rows
+topic_distribution_closed_choice.csv,D2000 overall n,driving_abroad,253,1988,12.726,source rows
+topic_distribution_closed_choice.csv,D1000 n,claims_policy_administration,342,1000,34.2,source rows
+topic_distribution_closed_choice.csv,D2000 overall n,claims_policy_administration,698,1988,35.111,source rows
+topic_distribution_closed_choice.csv,D1000 n,other_unclear,36,1000,3.6,source rows
+topic_distribution_closed_choice.csv,D2000 overall n,other_unclear,64,1988,3.219,source rows
+topic_distribution_closed_choice.csv,D1000 n,classification_failed,0,1000,0.0,source rows
+topic_distribution_closed_choice.csv,D2000 overall n,classification_failed,0,1988,0.0,source rows
+REPRODUCE.md,D2000,train,1633,1988,82.143,records
+REPRODUCE.md,D2000,validation,182,1988,9.155,records
+REPRODUCE.md,D2000,excluded by subtraction,173,1988,8.702,records
+matched_temperature_0.5.csv,Shared Base,false refusals,21,67,31.343,questions
+matched_temperature_0.5.csv,Shared Base + RAG,false refusals,3,67,4.478,questions
+matched_temperature_0.5.csv,D1000 SFT,false refusals,46,67,68.657,questions
+matched_temperature_0.5.csv,D2000 SFT,false refusals,41,67,61.194,questions
+matched_temperature_0.5.csv,D1000 SFT + RAG,false refusals,5,67,7.463,questions
+matched_temperature_0.5.csv,D2000 SFT + RAG,false refusals,7,67,10.448,questions

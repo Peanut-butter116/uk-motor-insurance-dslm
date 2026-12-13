@@ -1,0 +1,7 @@
+Condition,False refusals / 67,Correct refusals / 9,Parsed / 76,Resolved citations,Cited identifiers
+Shared Base,21,5,30,N/A,N/A
+Shared Base + RAG,3,5,67,93,113
+D1000 SFT,46,9,60,N/A,N/A
+D2000 SFT,41,7,59,N/A,N/A
+D1000 SFT + RAG,5,6,74,78,81
+D2000 SFT + RAG,7,6,70,85,91
