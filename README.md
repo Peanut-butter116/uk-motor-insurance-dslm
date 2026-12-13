@@ -40,7 +40,9 @@ The evaluated demo configuration used D2000 Ministral-3B with supervised fine-tu
 
 At 0.8, five additional questions received answers. Two were fully correct with full support, one was correct with partial support and two were incorrect. On the shared questions, the joint count fell from 37 to 35. The two additional supported answers brought it back to 37. The offline checker blocked one of 18 known problem answers. It passed all 14 factual errors.
 
-These are archived, single-seed results. Eight shared pairs still have unresolved correctness grades. The nine-question review queue and the small unanswerable set limit interpretation. A [separate punctuation sensitivity check](reports/d2000_ministral3b_evaluation/refusal_scoring_sensitivity.md) reports one additional correct refusal at 0.5. Until both saved runs are rescored together, keep the historical comparison intact. The sensitivity check does not change the correctness grades.
+These are archived, single-seed results. Eight shared pairs still have unresolved correctness grades. The nine-question review queue and the small unanswerable set limit interpretation.
+
+**Paired sensitivity check (13 December 2026).** The [completed rescore](reports/d2000_ministral3b_evaluation/refusal_scoring_sensitivity.md) reproduced both archived runs before normalising typographic apostrophes for refusal detection. At 0.5, correct refusals rose from 6/9 to 7/9 and parsed responses from 70/76 to 71/76. At 0.8, they rose from 5/9 to 6/9 and from 66/76 to 67/76. False refusals, citation resolution and all between-temperature differences stayed the same. The table above retains the original scoring used in the final documents. The [aggregate receipt](reports/d2000_ministral3b_evaluation/refusal_sensitivity_aggregate.json) records the sensitivity analysis separately. Correctness, policy support and the Qwen post-check were not regraded.
 
 ## Repository map
 
