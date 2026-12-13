@@ -1,0 +1,528 @@
+{
+  "status": "complete",
+  "scope": "assistant_target_behaviour",
+  "model": "qwen-lm/qwen2.5/transformers/1.5b-instruct/1",
+  "prompt_version": "assistant-target-behaviour-v2",
+  "prompt_sha256": "d8ab0c7ae3523244f16db84d7d607dd17d96a99ec0a5852b3a1a71e17fafa008",
+  "scoring": {
+    "method": "argmax over four single-token choices",
+    "batch_size": 24,
+    "threads": 4,
+    "dtype": "float32"
+  },
+  "exports": {
+    "D1000": {
+      "archive_version": 445,
+      "bundle_manifest_sha256": "d412f592d023c5be246c741cf0d04361eb8096f2ec5d8f0ce265603eb72acb32",
+      "training_jsonl_sha256": "9d46b2cbb2c03138d0279d6179207c9b17979c23bf89553bcea28374b6744f87",
+      "training_rows": 751,
+      "validation_rows": 83,
+      "unique_source_ids": 751,
+      "unique_encoded_rows": 751,
+      "fixed_template_refusals": 28
+    },
+    "D1500": {
+      "archive_version": 26,
+      "bundle_manifest_sha256": "8dec2a5aae862950306c331a41c98b900c20cb4413517d701be0a081827ec7b1",
+      "training_jsonl_sha256": "a1bd574a87d556e1d909a00632bbd23881c63411524f8814fd4ec1cc50fca40e",
+      "training_rows": 1221,
+      "validation_rows": 83,
+      "unique_source_ids": 1221,
+      "unique_encoded_rows": 1221,
+      "fixed_template_refusals": 28
+    }
+  },
+  "source_link_counts": {
+    "D1000": 751,
+    "D1500": 1221
+  },
+  "classifier_inputs": {
+    "unique_target_texts": 1163,
+    "model_targets": 1162,
+    "fixed_rule_or_empty_targets": 1
+  },
+  "candidate_verification": {
+    "assistant_header": "<|im_start|>assistant\n",
+    "continuation_prefix": "",
+    "token_ids": {
+      "A": 32,
+      "B": 33,
+      "C": 34,
+      "D": 35
+    },
+    "token_count_per_code": 1,
+    "distinct": true,
+    "assistant_boundary_rows_verified": 1168
+  },
+  "fictional_controls": {
+    "matched": 4,
+    "total": 6,
+    "by_expected": {
+      "answer": {
+        "answer": 2
+      },
+      "refusal": {
+        "refusal": 1,
+        "unclear": 1
+      },
+      "partial_answer_and_decline": {
+        "refusal": 1
+      },
+      "unclear": {
+        "unclear": 1
+      }
+    }
+  },
+  "targets_scored": 1162,
+  "tables": {
+    "D1000": {
+      "answerable": {
+        "answer": 370,
+        "refusal": 212,
+        "partial_answer_and_decline": 1,
+        "unclear": 1
+      },
+      "unanswerable": {
+        "answer": 15,
+        "refusal": 118,
+        "partial_answer_and_decline": 6,
+        "unclear": 28
+      },
+      "missing": {
+        "answer": 0,
+        "refusal": 0,
+        "partial_answer_and_decline": 0,
+        "unclear": 0
+      },
+      "other": {
+        "answer": 0,
+        "refusal": 0,
+        "partial_answer_and_decline": 0,
+        "unclear": 0
+      }
+    },
+    "D1500": {
+      "answerable": {
+        "answer": 575,
+        "refusal": 350,
+        "partial_answer_and_decline": 4,
+        "unclear": 1
+      },
+      "unanswerable": {
+        "answer": 23,
+        "refusal": 209,
+        "partial_answer_and_decline": 12,
+        "unclear": 47
+      },
+      "missing": {
+        "answer": 0,
+        "refusal": 0,
+        "partial_answer_and_decline": 0,
+        "unclear": 0
+      },
+      "other": {
+        "answer": 0,
+        "refusal": 0,
+        "partial_answer_and_decline": 0,
+        "unclear": 0
+      }
+    }
+  },
+  "fixed_template_tables": {
+    "D1000": {
+      "answerable": {
+        "answer": 0,
+        "refusal": 0,
+        "partial_answer_and_decline": 0,
+        "unclear": 0
+      },
+      "unanswerable": {
+        "answer": 0,
+        "refusal": 28,
+        "partial_answer_and_decline": 0,
+        "unclear": 0
+      },
+      "missing": {
+        "answer": 0,
+        "refusal": 0,
+        "partial_answer_and_decline": 0,
+        "unclear": 0
+      },
+      "other": {
+        "answer": 0,
+        "refusal": 0,
+        "partial_answer_and_decline": 0,
+        "unclear": 0
+      }
+    },
+    "D1500": {
+      "answerable": {
+        "answer": 0,
+        "refusal": 0,
+        "partial_answer_and_decline": 0,
+        "unclear": 0
+      },
+      "unanswerable": {
+        "answer": 0,
+        "refusal": 28,
+        "partial_answer_and_decline": 0,
+        "unclear": 0
+      },
+      "missing": {
+        "answer": 0,
+        "refusal": 0,
+        "partial_answer_and_decline": 0,
+        "unclear": 0
+      },
+      "other": {
+        "answer": 0,
+        "refusal": 0,
+        "partial_answer_and_decline": 0,
+        "unclear": 0
+      }
+    }
+  },
+  "lineage": {
+    "shared_exact_encoded_rows": 751,
+    "matched": {
+      "shared_unchanged_encoding": {
+        "D1000": {
+          "answerable": {
+            "answer": 370,
+            "refusal": 212,
+            "partial_answer_and_decline": 1,
+            "unclear": 1
+          },
+          "unanswerable": {
+            "answer": 15,
+            "refusal": 118,
+            "partial_answer_and_decline": 6,
+            "unclear": 28
+          },
+          "missing": {
+            "answer": 0,
+            "refusal": 0,
+            "partial_answer_and_decline": 0,
+            "unclear": 0
+          },
+          "other": {
+            "answer": 0,
+            "refusal": 0,
+            "partial_answer_and_decline": 0,
+            "unclear": 0
+          }
+        },
+        "D1500": {
+          "answerable": {
+            "answer": 370,
+            "refusal": 212,
+            "partial_answer_and_decline": 1,
+            "unclear": 1
+          },
+          "unanswerable": {
+            "answer": 15,
+            "refusal": 118,
+            "partial_answer_and_decline": 6,
+            "unclear": 28
+          },
+          "missing": {
+            "answer": 0,
+            "refusal": 0,
+            "partial_answer_and_decline": 0,
+            "unclear": 0
+          },
+          "other": {
+            "answer": 0,
+            "refusal": 0,
+            "partial_answer_and_decline": 0,
+            "unclear": 0
+          }
+        }
+      },
+      "changed_target": {
+        "D1000": {
+          "answerable": {
+            "answer": 0,
+            "refusal": 0,
+            "partial_answer_and_decline": 0,
+            "unclear": 0
+          },
+          "unanswerable": {
+            "answer": 0,
+            "refusal": 0,
+            "partial_answer_and_decline": 0,
+            "unclear": 0
+          },
+          "missing": {
+            "answer": 0,
+            "refusal": 0,
+            "partial_answer_and_decline": 0,
+            "unclear": 0
+          },
+          "other": {
+            "answer": 0,
+            "refusal": 0,
+            "partial_answer_and_decline": 0,
+            "unclear": 0
+          }
+        },
+        "D1500": {
+          "answerable": {
+            "answer": 0,
+            "refusal": 0,
+            "partial_answer_and_decline": 0,
+            "unclear": 0
+          },
+          "unanswerable": {
+            "answer": 0,
+            "refusal": 0,
+            "partial_answer_and_decline": 0,
+            "unclear": 0
+          },
+          "missing": {
+            "answer": 0,
+            "refusal": 0,
+            "partial_answer_and_decline": 0,
+            "unclear": 0
+          },
+          "other": {
+            "answer": 0,
+            "refusal": 0,
+            "partial_answer_and_decline": 0,
+            "unclear": 0
+          }
+        }
+      },
+      "same_target_changed_encoding": {
+        "D1000": {
+          "answerable": {
+            "answer": 0,
+            "refusal": 0,
+            "partial_answer_and_decline": 0,
+            "unclear": 0
+          },
+          "unanswerable": {
+            "answer": 0,
+            "refusal": 0,
+            "partial_answer_and_decline": 0,
+            "unclear": 0
+          },
+          "missing": {
+            "answer": 0,
+            "refusal": 0,
+            "partial_answer_and_decline": 0,
+            "unclear": 0
+          },
+          "other": {
+            "answer": 0,
+            "refusal": 0,
+            "partial_answer_and_decline": 0,
+            "unclear": 0
+          }
+        },
+        "D1500": {
+          "answerable": {
+            "answer": 0,
+            "refusal": 0,
+            "partial_answer_and_decline": 0,
+            "unclear": 0
+          },
+          "unanswerable": {
+            "answer": 0,
+            "refusal": 0,
+            "partial_answer_and_decline": 0,
+            "unclear": 0
+          },
+          "missing": {
+            "answer": 0,
+            "refusal": 0,
+            "partial_answer_and_decline": 0,
+            "unclear": 0
+          },
+          "other": {
+            "answer": 0,
+            "refusal": 0,
+            "partial_answer_and_decline": 0,
+            "unclear": 0
+          }
+        }
+      }
+    },
+    "unmatched_D1000": {
+      "answerable": {
+        "answer": 0,
+        "refusal": 0,
+        "partial_answer_and_decline": 0,
+        "unclear": 0
+      },
+      "unanswerable": {
+        "answer": 0,
+        "refusal": 0,
+        "partial_answer_and_decline": 0,
+        "unclear": 0
+      },
+      "missing": {
+        "answer": 0,
+        "refusal": 0,
+        "partial_answer_and_decline": 0,
+        "unclear": 0
+      },
+      "other": {
+        "answer": 0,
+        "refusal": 0,
+        "partial_answer_and_decline": 0,
+        "unclear": 0
+      }
+    },
+    "unmatched_D1500": {
+      "new_source_example": {
+        "answerable": {
+          "answer": 205,
+          "refusal": 138,
+          "partial_answer_and_decline": 3,
+          "unclear": 0
+        },
+        "unanswerable": {
+          "answer": 8,
+          "refusal": 91,
+          "partial_answer_and_decline": 6,
+          "unclear": 19
+        },
+        "missing": {
+          "answer": 0,
+          "refusal": 0,
+          "partial_answer_and_decline": 0,
+          "unclear": 0
+        },
+        "other": {
+          "answer": 0,
+          "refusal": 0,
+          "partial_answer_and_decline": 0,
+          "unclear": 0
+        }
+      },
+      "unmatched_original_source_id": {
+        "answerable": {
+          "answer": 0,
+          "refusal": 0,
+          "partial_answer_and_decline": 0,
+          "unclear": 0
+        },
+        "unanswerable": {
+          "answer": 0,
+          "refusal": 0,
+          "partial_answer_and_decline": 0,
+          "unclear": 0
+        },
+        "missing": {
+          "answer": 0,
+          "refusal": 0,
+          "partial_answer_and_decline": 0,
+          "unclear": 0
+        },
+        "other": {
+          "answer": 0,
+          "refusal": 0,
+          "partial_answer_and_decline": 0,
+          "unclear": 0
+        }
+      },
+      "unlinked": {
+        "answerable": {
+          "answer": 0,
+          "refusal": 0,
+          "partial_answer_and_decline": 0,
+          "unclear": 0
+        },
+        "unanswerable": {
+          "answer": 0,
+          "refusal": 0,
+          "partial_answer_and_decline": 0,
+          "unclear": 0
+        },
+        "missing": {
+          "answer": 0,
+          "refusal": 0,
+          "partial_answer_and_decline": 0,
+          "unclear": 0
+        },
+        "other": {
+          "answer": 0,
+          "refusal": 0,
+          "partial_answer_and_decline": 0,
+          "unclear": 0
+        }
+      }
+    },
+    "exact_repeat_rows": {
+      "D1000": 0,
+      "D1500": 0
+    }
+  },
+  "elapsed_seconds": 1590.09,
+  "pre_install_environment": {
+    "python": "3.13.18",
+    "implementation": "CPython",
+    "system": "Linux",
+    "machine": "x86_64",
+    "libc": "glibc",
+    "libc_version": "2.39",
+    "available_cpu_cores": 4,
+    "expected_packages": {
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "filelock": "4.2.12",
+      "fsspec": "2026.9.0",
+      "hf-xet": "1.8.0",
+      "huggingface-hub": "0.36.0",
+      "idna": "3.20",
+      "jinja2": "3.1.6",
+      "markupsafe": "3.0.4",
+      "mpmath": "1.3.0",
+      "networkx": "3.7",
+      "numpy": "2.5.5",
+      "packaging": "26.3",
+      "pyyaml": "6.0.3",
+      "regex": "2026.11.19",
+      "requests": "2.34.2",
+      "safetensors": "0.6.2",
+      "setuptools": "84.2.1",
+      "sympy": "1.14.0",
+      "tokenizers": "0.22.1",
+      "torch": "2.9.1+cpu",
+      "tqdm": "4.70.1",
+      "transformers": "4.57.1",
+      "typing-extensions": "4.16.0",
+      "urllib3": "2.8.0"
+    },
+    "installed_packages": {
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.4.9",
+      "filelock": "4.2.4",
+      "fsspec": "2025.12.0",
+      "hf-xet": "1.7.0",
+      "huggingface-hub": "1.33.0",
+      "idna": "3.20",
+      "jinja2": "3.1.6",
+      "markupsafe": "3.0.4",
+      "mpmath": "1.3.0",
+      "networkx": "3.7",
+      "numpy": "2.1.3",
+      "packaging": "26.3",
+      "pyyaml": "6.0.3",
+      "regex": "2025.11.3",
+      "requests": "2.34.2",
+      "safetensors": "0.8.0",
+      "setuptools": "81.0.0",
+      "sympy": "1.14.0",
+      "tokenizers": "0.23.3",
+      "torch": "2.11.0+cpu",
+      "tqdm": "4.67.3",
+      "transformers": "5.20.2",
+      "typing-extensions": "4.16.0",
+      "urllib3": "2.8.0"
+    },
+    "versions_match": false
+  },
+  "offline_wheelhouse_used": true
+}

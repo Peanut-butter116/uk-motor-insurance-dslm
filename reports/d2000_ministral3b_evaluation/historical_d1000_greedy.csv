@@ -1,0 +1,5 @@
+group,condition,do_sample,max_new_tokens,source_checkpoint,judged,answer_correctness,answer_correctness_numerator,answer_correctness_denominator,false_refusal,false_refusal_numerator,false_refusal_denominator,correct_refusal,correct_refusal_numerator,correct_refusal_denominator,parse_rate,parse_rate_numerator,parse_rate_denominator,citation_resolution,citation_resolution_numerator,citation_resolution_denominator,citation_support,citation_support_numerator,citation_support_denominator
+historical_d1000,base,False,700,444,76,0.18421052631578946,14,76,0.31343283582089554,21,67,0.2222222222222222,2,9,0.3684210526315789,28,76,,0,0,,0,0
+historical_d1000,base-rag,False,700,444,57,0.5877192982456141,33.5,57,0.014925373134328358,1,67,0.2222222222222222,2,9,0.75,57,76,0.8125,91,112,0.9140625,58.5,64
+historical_d1000,sft,False,700,444,76,0.1513157894736842,11.5,76,0.8059701492537313,54,67,0.8888888888888888,8,9,0.8947368421052632,68,76,,0,0,,0,0
+historical_d1000,sft-rag,False,700,444,67,0.6268656716417911,42,67,0.1044776119402985,7,67,0.7777777777777778,7,9,0.9605263157894737,73,76,1,71,71,0.9051724137931034,52.5,58

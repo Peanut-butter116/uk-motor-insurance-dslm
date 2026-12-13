@@ -1,0 +1,44 @@
+{
+  "status": "baseline_verified_decision_not_run",
+  "questions": 76,
+  "answerable": 67,
+  "unanswerable": 9,
+  "counts": {
+    "t05": {
+      "substantive_answers": 63,
+      "fully_correct_answerable": 39,
+      "fully_correct_supported_answerable": 37,
+      "false_refusals": 7,
+      "correct_refusals": 6,
+      "incorrect": 14,
+      "partially_correct": 1,
+      "unsupported": 9,
+      "both_incorrect_and_unsupported": 5,
+      "incorrect_or_unsupported": 18,
+      "unanswerable_unsupported": 1,
+      "unanswerable_support_unavailable": 1,
+      "unverifiable_correctness": 9,
+      "unavailable_support": 8,
+      "existing_queue_primary_unresolved": 0
+    },
+    "t08": {
+      "substantive_answers": 69,
+      "fully_correct_answerable": 42,
+      "fully_correct_supported_answerable": 37,
+      "false_refusals": 2,
+      "correct_refusals": 5,
+      "incorrect": 16,
+      "partially_correct": 0,
+      "unsupported": 11,
+      "both_incorrect_and_unsupported": 3,
+      "incorrect_or_unsupported": 24,
+      "unanswerable_unsupported": 2,
+      "unanswerable_support_unavailable": 0,
+      "unverifiable_correctness": 9,
+      "unavailable_support": 6,
+      "existing_queue_primary_unresolved": 1
+    }
+  },
+  "retrieval_and_prompt_revalidated": true,
+  "preserved_review_queue_questions": 9
+}

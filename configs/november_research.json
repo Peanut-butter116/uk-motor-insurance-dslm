@@ -1,0 +1,43 @@
+{
+  "protocol": "november-nested-sft-v1",
+  "status": "AWAITING_PRIVATE_DATA_FREEZE",
+  "model_key": "ministral3b",
+  "base_model": {
+    "id": "unsloth/Ministral-3-3B-Instruct-2512-bnb-4bit",
+    "revision": "8491af399e7ad92759da849790a5f7e6c2fdfbc4",
+    "class": "mistral3"
+  },
+  "seed": 0,
+  "training_sizes": [
+    500,
+    1000,
+    2000
+  ],
+  "training": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "learning_rate": 0.0001,
+    "epochs": 2,
+    "max_length": 2048,
+    "gradient_accumulation_steps": 8,
+    "smoke_steps": 2
+  },
+  "evaluation": {
+    "max_new_tokens": 700,
+    "max_total_tokens": 8192,
+    "do_sample": false
+  },
+  "conditions": [
+    "sft",
+    "sft-rag"
+  ],
+  "test_questions": 76,
+  "minimum_source_checkpoint": 445,
+  "independent_base_starts": true,
+  "nested_subsets_required": true,
+  "independent_verification_required": true,
+  "selection_permitted": false,
+  "paid_fallback_allowed": false,
+  "frozen_evaluation_files": null
+}

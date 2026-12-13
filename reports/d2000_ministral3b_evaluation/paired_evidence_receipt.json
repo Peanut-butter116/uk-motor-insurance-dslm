@@ -1,0 +1,175 @@
+{
+  "status": "scored",
+  "qualified_dimensions": {
+    "correctness": true,
+    "retrieval": true,
+    "citation": true
+  },
+  "questions": 76,
+  "answerable": 67,
+  "unanswerable": 9,
+  "responses_graded": 152,
+  "model": "unsloth/Qwen3-14B-bnb-4bit",
+  "revision": "b455922269e4678c84f854fe38a6993d73614a1e",
+  "tallies": {
+    "t05": {
+      "parsed": 70,
+      "correctness_fully_correct": 35,
+      "retrieval_fully_supported": 42,
+      "citation_supports_claim": 77,
+      "false_refusal": 7,
+      "substantive_answerable": 60,
+      "fully_correct": 35,
+      "fully_correct_supported": 33,
+      "correctness_incorrect": 13,
+      "retrieval_partly_supported": 8,
+      "correctness_partially_correct": 1,
+      "citation_unavailable": 5,
+      "correct_refusal": 6,
+      "substantive_unanswerable": 3,
+      "unsupported_unanswerable": 1,
+      "unavailable_unanswerable": 1,
+      "citation_does_not_support_claim": 2,
+      "correctness_unverifiable": 14,
+      "retrieval_unavailable": 13
+    },
+    "t08": {
+      "parsed": 66,
+      "correctness_fully_correct": 39,
+      "retrieval_fully_supported": 45,
+      "citation_supports_claim": 82,
+      "false_refusal": 2,
+      "substantive_answerable": 65,
+      "fully_correct": 37,
+      "fully_correct_supported": 32,
+      "citation_unavailable": 1,
+      "correctness_incorrect": 15,
+      "retrieval_partly_supported": 11,
+      "correct_refusal": 5,
+      "substantive_unanswerable": 4,
+      "unsupported_unanswerable": 2,
+      "unavailable_unanswerable": 0,
+      "correctness_unverifiable": 15,
+      "retrieval_unavailable": 13,
+      "citation_does_not_support_claim": 2
+    }
+  },
+  "gains_fully_correct_supported": 5,
+  "losses_fully_correct_supported": 6,
+  "switches": 6,
+  "answered_at_both_changed": 16,
+  "unanswerable_switch_verdict": {
+    "correctness": "fully_correct",
+    "retrieval_support": "partly_supported"
+  },
+  "manual_flags": {
+    "citation_claim_needs_review": 8,
+    "possible_answerability_label_conflict": 18,
+    "missing_valid_passage_id": 18,
+    "low_choice_margin": 2,
+    "grading_error": 10
+  },
+  "manual_rows": 54,
+  "calibration": {
+    "outcomes": [
+      {
+        "kind": "model_correctness",
+        "passed": true,
+        "actual": 1,
+        "expected": 1
+      },
+      {
+        "kind": "model_correctness",
+        "passed": true,
+        "actual": 0,
+        "expected": 0
+      },
+      {
+        "kind": "model_correctness",
+        "passed": true,
+        "actual": 0,
+        "expected": 0
+      },
+      {
+        "kind": "historical_refusal_rule",
+        "passed": true,
+        "actual": 0,
+        "expected": 0
+      },
+      {
+        "kind": "historical_refusal_rule",
+        "passed": true,
+        "actual": 1,
+        "expected": 1
+      },
+      {
+        "kind": "model_correctness",
+        "passed": true,
+        "actual": 0,
+        "expected": 0
+      },
+      {
+        "kind": "model_correctness",
+        "passed": true,
+        "actual": 0.5,
+        "expected": 0.5
+      },
+      {
+        "kind": "model_correctness",
+        "passed": true,
+        "actual": 1,
+        "expected": 1
+      },
+      {
+        "kind": "missing_authority_rule",
+        "passed": true,
+        "actual": null,
+        "expected": null
+      },
+      {
+        "kind": "model_retrieval_support",
+        "passed": true,
+        "actual": "fully_supported",
+        "expected": "fully_supported"
+      },
+      {
+        "kind": "model_retrieval_support",
+        "passed": true,
+        "actual": "partly_supported",
+        "expected": "partly_supported"
+      },
+      {
+        "kind": "model_retrieval_support",
+        "passed": true,
+        "actual": "unsupported",
+        "expected": "unsupported"
+      },
+      {
+        "kind": "model_citation_support",
+        "passed": true,
+        "actual": "supports_claim",
+        "expected": "supports_claim"
+      },
+      {
+        "kind": "model_citation_support",
+        "passed": true,
+        "actual": "does_not_support_claim",
+        "expected": "does_not_support_claim"
+      }
+    ],
+    "passed": 14,
+    "total": 14,
+    "qualified_dimensions": {
+      "correctness": true,
+      "retrieval": true,
+      "citation": true
+    }
+  },
+  "memory_regrade": {
+    "attempted": 34,
+    "recovered": 24,
+    "remaining": 10,
+    "reused": 118,
+    "method": "two T4 devices, unchanged grader prompts"
+  }
+}

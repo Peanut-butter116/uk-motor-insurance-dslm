@@ -1,0 +1,26 @@
+{
+  "source_version": 4,
+  "status": "export_ready",
+  "source_rows": 1988,
+  "training_rows": 1633,
+  "validation_rows": 182,
+  "excluded_rows": 173,
+  "exclude_reason_counts": {
+    "whole_record_over_2048_or_mask_incompatible": 112,
+    "protected_supporting_page_overlap": 61
+  },
+  "historical_train_retained": 668,
+  "historical_validation_retained": 12,
+  "frozen_evaluation": {
+    "questions": 76,
+    "file_sha256": {
+      "gold.jsonl": "f693ba2fe902fa2ae939c0d410c917713918d54c208a06c3341613f4b6b67a98",
+      "tasks.jsonl": "beae4713f14f859e16bfd2e5aa9f66bae6396b6a570212362a80be7819f3ea64",
+      "contexts.jsonl": "0a4cd5de543b10ea7d97aef6603ea5865580987122c166f188850c8303b13c24",
+      "chunks.jsonl": "2045945f6dca2e985eb74180adf630e940c639ca62967f3b70ee042835fa01b6"
+    },
+    "exact_question_and_supporting_page_overlap": 0
+  },
+  "bundle_manifest_sha256": "c7025846776b27c2654c8cc88547210651b3f85abae8d904f796c5fa53bf64bc",
+  "training_jsonl_sha256": "caeae86ecfdd460a5c570176ee9b2b98544aaf0e0664eee12071430da0c513d6"
+}

@@ -1,0 +1,7 @@
+group,condition,benchmark_questions,parse_rate_numerator,parse_rate_denominator,parse_rate,false_refusal_numerator,false_refusal_denominator,false_refusal,correct_refusal_numerator,correct_refusal_denominator,correct_refusal,citation_resolution_numerator,citation_resolution_denominator,citation_resolution,answer_correctness_numerator,answer_correctness_denominator,answer_correctness,citation_support_numerator,citation_support_denominator,citation_support,no_usable_final_answer,hit_token_cap,judged,excluded_by_original_blinding_check,unscored_correctness
+base,base,76,30,76,0.39473684210526316,21,67,0.31343283582089554,5,9,0.5555555555555556,,,,,0,,,,,0,9,0,0,76
+base,base-rag,76,67,76,0.881578947368421,3,67,0.04477611940298507,5,9,0.5555555555555556,93,113,0.8230088495575221,,0,,,0,,0,3,0,0,76
+d1000,sft,76,60,76,0.7894736842105263,46,67,0.6865671641791045,9,9,1.0,,,,,0,,,,,0,0,0,0,76
+d1000,sft-rag,76,74,76,0.9736842105263158,5,67,0.07462686567164178,6,9,0.6666666666666666,78,81,0.9629629629629629,,0,,,0,,0,0,0,0,76
+d2000,sft,76,59,76,0.7763157894736842,41,67,0.6119402985074627,7,9,0.7777777777777778,,,,,0,,,,,0,0,0,0,76
+d2000,sft-rag,76,70,76,0.9210526315789473,7,67,0.1044776119402985,6,9,0.6666666666666666,85,91,0.9340659340659341,,0,,,0,,0,0,0,0,76

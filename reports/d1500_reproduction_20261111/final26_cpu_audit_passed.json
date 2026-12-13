@@ -1,0 +1,14 @@
+{
+  "status": "INDEPENDENT_FINAL26_CPU_AUDIT_PASSED",
+  "passed": true,
+  "notebook_version": 9,
+  "script_version_id": 368678832,
+  "verification": "Actual hosted audit aggregate and terminal successful UI; full receipt/adapter/six reload gates/frozen hashes/exact original gold subset/unique task coverage checks passed.",
+  "release_manifest_sha256": "8dec2a5aae862950306c331a41c98b900c20cb4413517d701be0a081827ec7b1",
+  "adapter_sha256": "c7a2b410ce8d0d7e8d8e8916bee1a1991f9a26a31329de285c30c79e65cee95e",
+  "task_count": 152,
+  "response_counts": {
+    "base": 152,
+    "sft": 152
+  }
+}

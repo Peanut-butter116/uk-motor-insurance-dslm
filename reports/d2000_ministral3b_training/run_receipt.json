@@ -1,0 +1,15 @@
+{
+  "status": "ready_for_evaluation",
+  "run_id": "d2000-v4-ministral3b-d1000-recipe-t05",
+  "completed_steps": 410,
+  "planned_steps": 410,
+  "training_rows": 1633,
+  "validation_rows": 182,
+  "selected_checkpoint": "checkpoint-410",
+  "reload_passed": true,
+  "publication_readback_passed": true,
+  "adapter_sha256": "9bd549795c159580e505551aa8993f432ba881e405a218043557bb31457d9806",
+  "manifest_sha256": "c7025846776b27c2654c8cc88547210651b3f85abae8d904f796c5fa53bf64bc",
+  "mean_logged_step_training_loss": 0.24029211976179263,
+  "validation_loss": 0.3268137276172638
+}

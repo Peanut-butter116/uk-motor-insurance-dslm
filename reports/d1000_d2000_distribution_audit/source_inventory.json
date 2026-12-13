@@ -1,0 +1,743 @@
+{
+  "source_rows": {
+    "D1000": 1000,
+    "D2000": 1988
+  },
+  "source_cohorts": {
+    "D1000": {
+      "shared_unchanged": 1000
+    },
+    "D2000": {
+      "shared_unchanged": 1000,
+      "D2000_only": 988
+    }
+  },
+  "unique_content": {
+    "D1000": 1000,
+    "D2000": 1988
+  },
+  "D2000_only": 988,
+  "comparison": {
+    "answerability": [
+      {
+        "label": "answerable",
+        "D1000_count": 788,
+        "D1000_n": 1000,
+        "D1000_pct": 78.8,
+        "D2000_count": 1533,
+        "D2000_n": 1988,
+        "D2000_pct": 77.11267605633803,
+        "change_pp": -1.6873
+      },
+      {
+        "label": "unanswerable",
+        "D1000_count": 212,
+        "D1000_n": 1000,
+        "D1000_pct": 21.2,
+        "D2000_count": 455,
+        "D2000_n": 1988,
+        "D2000_pct": 22.887323943661972,
+        "change_pp": 1.6873
+      }
+    ],
+    "generation_model": [
+      {
+        "label": "grok-4.6",
+        "D1000_count": 0,
+        "D1000_n": 1000,
+        "D1000_pct": 0.0,
+        "D2000_count": 808,
+        "D2000_n": 1988,
+        "D2000_pct": 40.643863179074444,
+        "change_pp": 40.6439
+      },
+      {
+        "label": "gemini-3.1-flash-lite",
+        "D1000_count": 226,
+        "D1000_n": 1000,
+        "D1000_pct": 22.6,
+        "D2000_count": 226,
+        "D2000_n": 1988,
+        "D2000_pct": 11.368209255533198,
+        "change_pp": -11.2318
+      },
+      {
+        "label": "claude-sonnet-4-6",
+        "D1000_count": 190,
+        "D1000_n": 1000,
+        "D1000_pct": 19.0,
+        "D2000_count": 190,
+        "D2000_n": 1988,
+        "D2000_pct": 9.557344064386317,
+        "change_pp": -9.4427
+      },
+      {
+        "label": "gemini-3.5-flash-lite",
+        "D1000_count": 158,
+        "D1000_n": 1000,
+        "D1000_pct": 15.8,
+        "D2000_count": 158,
+        "D2000_n": 1988,
+        "D2000_pct": 7.9476861167002015,
+        "change_pp": -7.8523
+      },
+      {
+        "label": "missing",
+        "D1000_count": 135,
+        "D1000_n": 1000,
+        "D1000_pct": 13.5,
+        "D2000_count": 135,
+        "D2000_n": 1988,
+        "D2000_pct": 6.790744466800805,
+        "change_pp": -6.7093
+      },
+      {
+        "label": "openai/gpt-oss-120b",
+        "D1000_count": 263,
+        "D1000_n": 1000,
+        "D1000_pct": 26.3,
+        "D2000_count": 443,
+        "D2000_n": 1988,
+        "D2000_pct": 22.28370221327968,
+        "change_pp": -4.0163
+      },
+      {
+        "label": "openai/gpt-oss-20b",
+        "D1000_count": 28,
+        "D1000_n": 1000,
+        "D1000_pct": 2.8,
+        "D2000_count": 28,
+        "D2000_n": 1988,
+        "D2000_pct": 1.408450704225352,
+        "change_pp": -1.3915
+      }
+    ],
+    "data_origin": [
+      {
+        "label": "generated",
+        "D1000_count": 865,
+        "D1000_n": 1000,
+        "D1000_pct": 86.5,
+        "D2000_count": 1853,
+        "D2000_n": 1988,
+        "D2000_pct": 93.2092555331992,
+        "change_pp": 6.7093
+      },
+      {
+        "label": "legacy",
+        "D1000_count": 135,
+        "D1000_n": 1000,
+        "D1000_pct": 13.5,
+        "D2000_count": 135,
+        "D2000_n": 1988,
+        "D2000_pct": 6.790744466800805,
+        "change_pp": -6.7093
+      }
+    ],
+    "insurer": [
+      {
+        "label": "Hastings Direct",
+        "D1000_count": 755,
+        "D1000_n": 1000,
+        "D1000_pct": 75.5,
+        "D2000_count": 1743,
+        "D2000_n": 1988,
+        "D2000_pct": 87.67605633802818,
+        "change_pp": 12.1761
+      },
+      {
+        "label": "AXA",
+        "D1000_count": 81,
+        "D1000_n": 1000,
+        "D1000_pct": 8.1,
+        "D2000_count": 81,
+        "D2000_n": 1988,
+        "D2000_pct": 4.074446680080483,
+        "change_pp": -4.0256
+      },
+      {
+        "label": "Aviva",
+        "D1000_count": 57,
+        "D1000_n": 1000,
+        "D1000_pct": 5.7,
+        "D2000_count": 57,
+        "D2000_n": 1988,
+        "D2000_pct": 2.867203219315895,
+        "change_pp": -2.8328
+      },
+      {
+        "label": "AA",
+        "D1000_count": 43,
+        "D1000_n": 1000,
+        "D1000_pct": 4.3,
+        "D2000_count": 43,
+        "D2000_n": 1988,
+        "D2000_pct": 2.162977867203219,
+        "change_pp": -2.137
+      },
+      {
+        "label": "Admiral",
+        "D1000_count": 35,
+        "D1000_n": 1000,
+        "D1000_pct": 3.5,
+        "D2000_count": 35,
+        "D2000_n": 1988,
+        "D2000_pct": 1.7605633802816902,
+        "change_pp": -1.7394
+      },
+      {
+        "label": "Ageas",
+        "D1000_count": 29,
+        "D1000_n": 1000,
+        "D1000_pct": 2.9,
+        "D2000_count": 29,
+        "D2000_n": 1988,
+        "D2000_pct": 1.4587525150905432,
+        "change_pp": -1.4412
+      }
+    ],
+    "policy_id": [
+      {
+        "label": "HP-PC-GW-10-23.pdf",
+        "D1000_count": 0,
+        "D1000_n": 1000,
+        "D1000_pct": 0.0,
+        "D2000_count": 460,
+        "D2000_n": 1988,
+        "D2000_pct": 23.138832997987926,
+        "change_pp": 23.1388
+      },
+      {
+        "label": "HD-PYD-PC-GW-06-26.pdf",
+        "D1000_count": 285,
+        "D1000_n": 1000,
+        "D1000_pct": 28.5,
+        "D2000_count": 285,
+        "D2000_n": 1988,
+        "D2000_pct": 14.336016096579478,
+        "change_pp": -14.164
+      },
+      {
+        "label": "HE-PC-GW-10-23.pdf",
+        "D1000_count": 0,
+        "D1000_n": 1000,
+        "D1000_pct": 0.0,
+        "D2000_count": 280,
+        "D2000_n": 1988,
+        "D2000_pct": 14.084507042253522,
+        "change_pp": 14.0845
+      },
+      {
+        "label": "HD-YD-PC-GW-03-26.pdf",
+        "D1000_count": 234,
+        "D1000_n": 1000,
+        "D1000_pct": 23.4,
+        "D2000_count": 234,
+        "D2000_n": 1988,
+        "D2000_pct": 11.770623742454728,
+        "change_pp": -11.6294
+      },
+      {
+        "label": "HD-YD-PC-GW-10-23.pdf",
+        "D1000_count": 32,
+        "D1000_n": 1000,
+        "D1000_pct": 3.2,
+        "D2000_count": 280,
+        "D2000_n": 1988,
+        "D2000_pct": 14.084507042253522,
+        "change_pp": 10.8845
+      },
+      {
+        "label": "HD-PC-GW-10-23.pdf",
+        "D1000_count": 82,
+        "D1000_n": 1000,
+        "D1000_pct": 8.2,
+        "D2000_count": 82,
+        "D2000_n": 1988,
+        "D2000_pct": 4.124748490945674,
+        "change_pp": -4.0753
+      },
+      {
+        "label": "HD-PC-AP-GW-09-24.pdf",
+        "D1000_count": 78,
+        "D1000_n": 1000,
+        "D1000_pct": 7.8,
+        "D2000_count": 78,
+        "D2000_n": 1988,
+        "D2000_pct": 3.9235412474849096,
+        "change_pp": -3.8765
+      },
+      {
+        "label": "AXA Plus Car Insurance Sample Policy Wording.pdf",
+        "D1000_count": 45,
+        "D1000_n": 1000,
+        "D1000_pct": 4.5,
+        "D2000_count": 45,
+        "D2000_n": 1988,
+        "D2000_pct": 2.2635814889336014,
+        "change_pp": -2.2364
+      },
+      {
+        "label": "HD-PC-AP-GW-06-25.pdf",
+        "D1000_count": 44,
+        "D1000_n": 1000,
+        "D1000_pct": 4.4,
+        "D2000_count": 44,
+        "D2000_n": 1988,
+        "D2000_pct": 2.2132796780684103,
+        "change_pp": -2.1867
+      },
+      {
+        "label": "aa-car-insurance-policy-booklet-december-2023.pdf",
+        "D1000_count": 41,
+        "D1000_n": 1000,
+        "D1000_pct": 4.1,
+        "D2000_count": 41,
+        "D2000_n": 1988,
+        "D2000_pct": 2.062374245472837,
+        "change_pp": -2.0376
+      },
+      {
+        "label": "AXA Car Insurance Sample Policy Wording.pdf",
+        "D1000_count": 36,
+        "D1000_n": 1000,
+        "D1000_pct": 3.6,
+        "D2000_count": 36,
+        "D2000_n": 1988,
+        "D2000_pct": 1.8108651911468814,
+        "change_pp": -1.7891
+      },
+      {
+        "label": "AD-003-040-Your-Car-Insurance-Guide.pdf",
+        "D1000_count": 29,
+        "D1000_n": 1000,
+        "D1000_pct": 2.9,
+        "D2000_count": 29,
+        "D2000_n": 1988,
+        "D2000_pct": 1.4587525150905432,
+        "change_pp": -1.4412
+      },
+      {
+        "label": "Insurance_policy_default_v15.pdf",
+        "D1000_count": 29,
+        "D1000_n": 1000,
+        "D1000_pct": 2.9,
+        "D2000_count": 29,
+        "D2000_n": 1988,
+        "D2000_pct": 1.4587525150905432,
+        "change_pp": -1.4412
+      },
+      {
+        "label": "insurance-motor-breakdown-policy-wording-261017-NMDOR0064.pdf",
+        "D1000_count": 19,
+        "D1000_n": 1000,
+        "D1000_pct": 1.9,
+        "D2000_count": 19,
+        "D2000_n": 1988,
+        "D2000_pct": 0.9557344064386318,
+        "change_pp": -0.9443
+      },
+      {
+        "label": "ageas-car-essentials-policy-booklet.pdf",
+        "D1000_count": 17,
+        "D1000_n": 1000,
+        "D1000_pct": 1.7,
+        "D2000_count": 17,
+        "D2000_n": 1988,
+        "D2000_pct": 0.8551307847082495,
+        "change_pp": -0.8449
+      },
+      {
+        "label": "ageas-car-insurance-policy-wording-dated-september-2025.pdf",
+        "D1000_count": 12,
+        "D1000_n": 1000,
+        "D1000_pct": 1.2,
+        "D2000_count": 12,
+        "D2000_n": 1988,
+        "D2000_pct": 0.6036217303822937,
+        "change_pp": -0.5964
+      },
+      {
+        "label": "insurance-motor-breakdown-insurance-product-information-document-NMDOR14136.pdf",
+        "D1000_count": 7,
+        "D1000_n": 1000,
+        "D1000_pct": 0.7,
+        "D2000_count": 7,
+        "D2000_n": 1988,
+        "D2000_pct": 0.352112676056338,
+        "change_pp": -0.3479
+      },
+      {
+        "label": "AD-004-026-Renewal-Brochure.pdf",
+        "D1000_count": 6,
+        "D1000_n": 1000,
+        "D1000_pct": 0.6,
+        "D2000_count": 6,
+        "D2000_n": 1988,
+        "D2000_pct": 0.30181086519114686,
+        "change_pp": -0.2982
+      },
+      {
+        "label": "Insurance_product_important_information_default_v13.pdf",
+        "D1000_count": 2,
+        "D1000_n": 1000,
+        "D1000_pct": 0.2,
+        "D2000_count": 2,
+        "D2000_n": 1988,
+        "D2000_pct": 0.1006036217303823,
+        "change_pp": -0.0994
+      },
+      {
+        "label": "comprehensive-silver-202505.pdf",
+        "D1000_count": 2,
+        "D1000_n": 1000,
+        "D1000_pct": 0.2,
+        "D2000_count": 2,
+        "D2000_n": 1988,
+        "D2000_pct": 0.1006036217303823,
+        "change_pp": -0.0994
+      }
+    ],
+    "policy_version": [
+      {
+        "label": "sha256:884abbf64082581c9d892f0ae1794d20f5ef238ab82af5c3ca0e976e6b4d775f",
+        "D1000_count": 0,
+        "D1000_n": 1000,
+        "D1000_pct": 0.0,
+        "D2000_count": 460,
+        "D2000_n": 1988,
+        "D2000_pct": 23.138832997987926,
+        "change_pp": 23.1388
+      },
+      {
+        "label": "sha256:d91f8be4c3d271a9a811bca81a4dfcbdee1305ec9659e4b70e3fd3205a1081d6",
+        "D1000_count": 285,
+        "D1000_n": 1000,
+        "D1000_pct": 28.5,
+        "D2000_count": 285,
+        "D2000_n": 1988,
+        "D2000_pct": 14.336016096579478,
+        "change_pp": -14.164
+      },
+      {
+        "label": "sha256:d28af8347b3292b6991b1e09cc0b6d89c68d13ccaaca0150c20a82382bdac823",
+        "D1000_count": 0,
+        "D1000_n": 1000,
+        "D1000_pct": 0.0,
+        "D2000_count": 280,
+        "D2000_n": 1988,
+        "D2000_pct": 14.084507042253522,
+        "change_pp": 14.0845
+      },
+      {
+        "label": "sha256:c99c9295dbfb618ee40d25c6197b67b62070714059126a5c201fe990a80bf2c8",
+        "D1000_count": 234,
+        "D1000_n": 1000,
+        "D1000_pct": 23.4,
+        "D2000_count": 234,
+        "D2000_n": 1988,
+        "D2000_pct": 11.770623742454728,
+        "change_pp": -11.6294
+      },
+      {
+        "label": "sha256:4c22573acfc414c69c09eefc57ad0a0e5197c2e5613ac44371991a406191d5b4",
+        "D1000_count": 32,
+        "D1000_n": 1000,
+        "D1000_pct": 3.2,
+        "D2000_count": 280,
+        "D2000_n": 1988,
+        "D2000_pct": 14.084507042253522,
+        "change_pp": 10.8845
+      },
+      {
+        "label": "sha256:a710f17c1583c5d20f8de5a65eca41c351325123a9dde4484c7c130982842c9d",
+        "D1000_count": 82,
+        "D1000_n": 1000,
+        "D1000_pct": 8.2,
+        "D2000_count": 82,
+        "D2000_n": 1988,
+        "D2000_pct": 4.124748490945674,
+        "change_pp": -4.0753
+      },
+      {
+        "label": "sha256:f6bcb06bab7e6152602fc6ab10b3dc39e81502f75ef2c7e566bdde81185ac646",
+        "D1000_count": 78,
+        "D1000_n": 1000,
+        "D1000_pct": 7.8,
+        "D2000_count": 78,
+        "D2000_n": 1988,
+        "D2000_pct": 3.9235412474849096,
+        "change_pp": -3.8765
+      },
+      {
+        "label": "sha256:e644239480a6c42be2cb789d15c3caf30918870642fc05c6ad635b02661301e7",
+        "D1000_count": 45,
+        "D1000_n": 1000,
+        "D1000_pct": 4.5,
+        "D2000_count": 45,
+        "D2000_n": 1988,
+        "D2000_pct": 2.2635814889336014,
+        "change_pp": -2.2364
+      },
+      {
+        "label": "sha256:2c1c0f781a64b7444bd78e0fa4b6567a0c3fb822106cc3e99b7c1f1f335bd7c8",
+        "D1000_count": 44,
+        "D1000_n": 1000,
+        "D1000_pct": 4.4,
+        "D2000_count": 44,
+        "D2000_n": 1988,
+        "D2000_pct": 2.2132796780684103,
+        "change_pp": -2.1867
+      },
+      {
+        "label": "sha256:a036f8306d547fd7892737e6dc31e95bd3b2d0e37e6522ff30486414ce6bb7f1",
+        "D1000_count": 41,
+        "D1000_n": 1000,
+        "D1000_pct": 4.1,
+        "D2000_count": 41,
+        "D2000_n": 1988,
+        "D2000_pct": 2.062374245472837,
+        "change_pp": -2.0376
+      },
+      {
+        "label": "sha256:0c0356ad5424c433a0c07ea77b9d35259bea9468a84c8c73252c60144dd388f8",
+        "D1000_count": 36,
+        "D1000_n": 1000,
+        "D1000_pct": 3.6,
+        "D2000_count": 36,
+        "D2000_n": 1988,
+        "D2000_pct": 1.8108651911468814,
+        "change_pp": -1.7891
+      },
+      {
+        "label": "sha256:8da9f16ef826dffb9be9bad0d6b2b3049cabe0ed0aec8e99da46a7202edceafc",
+        "D1000_count": 29,
+        "D1000_n": 1000,
+        "D1000_pct": 2.9,
+        "D2000_count": 29,
+        "D2000_n": 1988,
+        "D2000_pct": 1.4587525150905432,
+        "change_pp": -1.4412
+      },
+      {
+        "label": "sha256:d160ab264343ba5ba4dce261fd77b156f184e09539594026d90f0bef6eaeef18",
+        "D1000_count": 29,
+        "D1000_n": 1000,
+        "D1000_pct": 2.9,
+        "D2000_count": 29,
+        "D2000_n": 1988,
+        "D2000_pct": 1.4587525150905432,
+        "change_pp": -1.4412
+      },
+      {
+        "label": "sha256:2a9829c84e07bea887455cb9ce401c823b2e4361450e86f917c9178f0096d36b",
+        "D1000_count": 19,
+        "D1000_n": 1000,
+        "D1000_pct": 1.9,
+        "D2000_count": 19,
+        "D2000_n": 1988,
+        "D2000_pct": 0.9557344064386318,
+        "change_pp": -0.9443
+      },
+      {
+        "label": "sha256:372a76f928ce646f131dfd17a717cb660b74edd6739ad9374c85d73758bb687a",
+        "D1000_count": 17,
+        "D1000_n": 1000,
+        "D1000_pct": 1.7,
+        "D2000_count": 17,
+        "D2000_n": 1988,
+        "D2000_pct": 0.8551307847082495,
+        "change_pp": -0.8449
+      },
+      {
+        "label": "sha256:3ed0cedf929821cbefd9137be0b55704059e04d2b7051d35c1c7dd931a4ec7a0",
+        "D1000_count": 12,
+        "D1000_n": 1000,
+        "D1000_pct": 1.2,
+        "D2000_count": 12,
+        "D2000_n": 1988,
+        "D2000_pct": 0.6036217303822937,
+        "change_pp": -0.5964
+      },
+      {
+        "label": "sha256:f0ff9e0f5a8e684929a3b42ffc94acf65d218e699060287bcafbaa224e7113b2",
+        "D1000_count": 7,
+        "D1000_n": 1000,
+        "D1000_pct": 0.7,
+        "D2000_count": 7,
+        "D2000_n": 1988,
+        "D2000_pct": 0.352112676056338,
+        "change_pp": -0.3479
+      },
+      {
+        "label": "sha256:28faf4e6c52efed1be6128d9ad4a84fce158c9d142ca5d802ab3faae6ad92d52",
+        "D1000_count": 6,
+        "D1000_n": 1000,
+        "D1000_pct": 0.6,
+        "D2000_count": 6,
+        "D2000_n": 1988,
+        "D2000_pct": 0.30181086519114686,
+        "change_pp": -0.2982
+      },
+      {
+        "label": "sha256:4a936c76307e5123edbf4bc1fc6260edaaf798321237f5c446f0badb71e35edb",
+        "D1000_count": 2,
+        "D1000_n": 1000,
+        "D1000_pct": 0.2,
+        "D2000_count": 2,
+        "D2000_n": 1988,
+        "D2000_pct": 0.1006036217303823,
+        "change_pp": -0.0994
+      },
+      {
+        "label": "sha256:790707e90b2d375c46971661950b57e910250ff19e2db272bab8cde18be76d69",
+        "D1000_count": 2,
+        "D1000_n": 1000,
+        "D1000_pct": 0.2,
+        "D2000_count": 2,
+        "D2000_n": 1988,
+        "D2000_pct": 0.1006036217303823,
+        "change_pp": -0.0994
+      }
+    ]
+  },
+  "D2000_only_distributions": {
+    "answerability": [
+      {
+        "label": "answerable",
+        "D1000_count": null,
+        "D1000_n": 0,
+        "D1000_pct": null,
+        "D2000_count": 745,
+        "D2000_n": 988,
+        "D2000_pct": 75.40485829959515,
+        "change_pp": null
+      },
+      {
+        "label": "unanswerable",
+        "D1000_count": null,
+        "D1000_n": 0,
+        "D1000_pct": null,
+        "D2000_count": 243,
+        "D2000_n": 988,
+        "D2000_pct": 24.59514170040486,
+        "change_pp": null
+      }
+    ],
+    "generation_model": [
+      {
+        "label": "grok-4.6",
+        "D1000_count": null,
+        "D1000_n": 0,
+        "D1000_pct": null,
+        "D2000_count": 808,
+        "D2000_n": 988,
+        "D2000_pct": 81.78137651821862,
+        "change_pp": null
+      },
+      {
+        "label": "openai/gpt-oss-120b",
+        "D1000_count": null,
+        "D1000_n": 0,
+        "D1000_pct": null,
+        "D2000_count": 180,
+        "D2000_n": 988,
+        "D2000_pct": 18.218623481781375,
+        "change_pp": null
+      }
+    ],
+    "data_origin": [
+      {
+        "label": "generated",
+        "D1000_count": null,
+        "D1000_n": 0,
+        "D1000_pct": null,
+        "D2000_count": 988,
+        "D2000_n": 988,
+        "D2000_pct": 100.0,
+        "change_pp": null
+      }
+    ],
+    "insurer": [
+      {
+        "label": "Hastings Direct",
+        "D1000_count": null,
+        "D1000_n": 0,
+        "D1000_pct": null,
+        "D2000_count": 988,
+        "D2000_n": 988,
+        "D2000_pct": 100.0,
+        "change_pp": null
+      }
+    ],
+    "policy_id": [
+      {
+        "label": "HD-YD-PC-GW-10-23.pdf",
+        "D1000_count": null,
+        "D1000_n": 0,
+        "D1000_pct": null,
+        "D2000_count": 248,
+        "D2000_n": 988,
+        "D2000_pct": 25.101214574898787,
+        "change_pp": null
+      },
+      {
+        "label": "HE-PC-GW-10-23.pdf",
+        "D1000_count": null,
+        "D1000_n": 0,
+        "D1000_pct": null,
+        "D2000_count": 280,
+        "D2000_n": 988,
+        "D2000_pct": 28.34008097165992,
+        "change_pp": null
+      },
+      {
+        "label": "HP-PC-GW-10-23.pdf",
+        "D1000_count": null,
+        "D1000_n": 0,
+        "D1000_pct": null,
+        "D2000_count": 460,
+        "D2000_n": 988,
+        "D2000_pct": 46.558704453441294,
+        "change_pp": null
+      }
+    ],
+    "policy_version": [
+      {
+        "label": "sha256:4c22573acfc414c69c09eefc57ad0a0e5197c2e5613ac44371991a406191d5b4",
+        "D1000_count": null,
+        "D1000_n": 0,
+        "D1000_pct": null,
+        "D2000_count": 248,
+        "D2000_n": 988,
+        "D2000_pct": 25.101214574898787,
+        "change_pp": null
+      },
+      {
+        "label": "sha256:884abbf64082581c9d892f0ae1794d20f5ef238ab82af5c3ca0e976e6b4d775f",
+        "D1000_count": null,
+        "D1000_n": 0,
+        "D1000_pct": null,
+        "D2000_count": 460,
+        "D2000_n": 988,
+        "D2000_pct": 46.558704453441294,
+        "change_pp": null
+      },
+      {
+        "label": "sha256:d28af8347b3292b6991b1e09cc0b6d89c68d13ccaaca0150c20a82382bdac823",
+        "D1000_count": null,
+        "D1000_n": 0,
+        "D1000_pct": null,
+        "D2000_count": 280,
+        "D2000_n": 988,
+        "D2000_pct": 28.34008097165992,
+        "change_pp": null
+      }
+    ]
+  },
+  "source_manifest_sha256": {
+    "D1000": "b7b0c3a1c4d1a8ffb11f3efe720470e68d2001a801f118047405dcc3b73ac047",
+    "D2000": "becec1a105a82f4d26af8fb566dd0452bd394c288a30757c38774a7ad47069c3"
+  },
+  "classifier_calls": 0
+}

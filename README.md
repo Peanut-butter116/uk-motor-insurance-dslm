@@ -18,6 +18,7 @@ Sijia He prepared these three editable documents for the Tech Mahindra Makers La
 
 | What you want to do | Start with |
 | --- | --- |
+| Review consolidation and provenance | [Final repository audit](docs/consolidation_audit_2026-12-13.md) |
 | Understand the project | [Final documents](#final-deliverables), then the [experiment index](#reproduce-an-experiment) |
 | Trace the figures | [Evidence by finding](#find-the-evidence), [White paper plots](reports/analysis/figures/), [130-row results register](reports/analysis/TechM_Evidence_Register.csv) and [data catalogue](data/README.md) |
 | Check the training data | [Source history](docs/dataset_sources.md), [frozen question schema](data/gold/SCHEMA.md), [training split and private assets](REPRODUCE.md) |
@@ -72,6 +73,8 @@ Run the commands below from the root of this repository unless a row says otherw
 | Evidence support and blinded correctness | [Evidence grader](cloud/d2000_evaluation/evidence_grade.py), [blinded second review](cloud/d2000_evaluation/shared_correctness.py), [stager](cloud/d2000_evaluation/stage_shared_correctness.py). `python -m cloud.d2000_evaluation.stage_shared_correctness "$RUN_DIR/review" "$ORIGINAL_GRADE_RECEIPT" "$CATCHUP_RECEIPT"` | Both saved outputs, references, applicable wording, original grades and approved private GPU grader. | Private paired grades, nine-case human-review queue and [aggregate judgments](reports/d2000_ministral3b_evaluation/shared_correctness_aggregate.json). |
 | Qwen post-generation check | [Decision worker](cloud/d2000_evaluation/qwen_postcheck.py), [stager](cloud/d2000_evaluation/stage_qwen_postcheck.py). `python -m cloud.d2000_evaluation.stage_qwen_postcheck "$RUN_DIR/qwen" "$TOPIC_NOTEBOOK_PY"` | Exact 0.5 candidates and passages, private anchors, pinned Qwen and offline CPU wheelhouse. | Private binary decisions, joined to the audit afterwards, and [aggregate outcomes](reports/d2000_ministral3b_evaluation/qwen_postcheck_aggregate.json). |
 | Test browser, private batch and release | [Private browser](cloud/d2000_evaluation/test_set_browser.py), [batch CLI](scripts/handover_batch.py), [handover checks](scripts/check_handover.py). `python -m cloud.d2000_evaluation.stage_test_set_browser "$RUN_DIR/browser"` or from root `python scripts/check_handover.py`. | Private browser needs the matched outputs and baseline receipt. Public checks and fixture need only the checkout. | Browser with private evidence mapping, batch receipts and aggregate checks. |
+
+See the [source generation and supervision audit commands](REPRODUCE.md#source-generation-and-supervision-audits) for synthetic QA, training targets and the blinded refusal follow-up.
 
 ### Clean-checkout walkthrough
 

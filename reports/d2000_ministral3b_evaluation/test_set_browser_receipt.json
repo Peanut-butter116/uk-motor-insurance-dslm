@@ -1,0 +1,15 @@
+{
+  "status": "verified",
+  "questions": 76,
+  "responses_matched": 76,
+  "answerable": 67,
+  "unanswerable": 9,
+  "substantive_answers": 63,
+  "refusals": 13,
+  "false_refusals": 7,
+  "unanswerable_answers": 3,
+  "parse_fallbacks": 6,
+  "citations": 91,
+  "citations_resolved": 85,
+  "file": "test-set.html"
+}

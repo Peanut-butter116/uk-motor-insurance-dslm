@@ -1,0 +1,37 @@
+{
+  "status": "ready_for_human",
+  "kaggle_version": 11,
+  "reproduced_published_classification": true,
+  "classification_prompt_sha256": "d8ab0c7ae3523244f16db84d7d607dd17d96a99ec0a5852b3a1a71e17fafa008",
+  "model": "qwen-lm/qwen2.5/transformers/1.5b-instruct/1",
+  "seed": 20261123,
+  "total_sample": 80,
+  "strata": {
+    "D1000_flagged": {
+      "population": 212,
+      "sample": 20
+    },
+    "D1000_other": {
+      "population": 372,
+      "sample": 20
+    },
+    "D1500_additions_flagged": {
+      "population": 138,
+      "sample": 20
+    },
+    "D1500_additions_other": {
+      "population": 208,
+      "sample": 20
+    }
+  },
+  "view_has_evidence": 80,
+  "view_missing_evidence": 0,
+  "human_judgements_recorded": 0,
+  "design_precision": {
+    "worst_case_normal_95_half_width_pp": 21.583561437656957,
+    "perfect_classifier_review_difference_95_bounds_pp": [
+      -18.379325362261454,
+      24.00526565840526
+    ]
+  }
+}

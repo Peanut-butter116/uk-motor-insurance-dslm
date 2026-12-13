@@ -1,0 +1,80 @@
+{
+  "archive_sha256": "976b98ac2b1ccc0d1bae15d570d30ca733e831b8e1cf447043cbe80a98149a12",
+  "split_manifest_sha256": "d412f592d023c5be246c741cf0d04361eb8096f2ec5d8f0ce265603eb72acb32",
+  "bundle_hashes": {
+    "smollm1b7-validation.jsonl": "8887795874b5ecb92d47bdd280e977cedd7b091168dd3b31f480b4659eff20f9",
+    "ministral3b-validation.jsonl": "4f3c9705a4a23f80a598d429b91df56e3d9e8e2acdd49250bad2132f4d789630",
+    "ministral3b-train.jsonl": "9d46b2cbb2c03138d0279d6179207c9b17979c23bf89553bcea28374b6744f87",
+    "qwen3b-validation.jsonl": "679f3eec62a503623343c66360b8a766b1e842b8e1930465ac9bbc086e45b06e",
+    "smollm1b7-train.jsonl": "2c4f0a2b2aa492880f9ce52740184e72b9a28fadaa6eeb131de843f10f2943ca",
+    "qwen3b-train.jsonl": "faa687844089867bfd008ba458d94ffbe2f8d988c7cfc1634a355b4cdd28b54d"
+  },
+  "training_rows": 751,
+  "training_unique_ids": 751,
+  "training_unique_encoded_rows": 751,
+  "validation_rows": 83,
+  "train_validation_disjoint": true,
+  "evaluation_gold_rows": 76,
+  "evaluation_gold_sha256": "f693ba2fe902fa2ae939c0d410c917713918d54c208a06c3341613f4b6b67a98",
+  "decoded_targets_verified_against_source": 751,
+  "fixed_template_refusals": 28,
+  "unclassified_targets": 723,
+  "unlinked_training_rows": 0,
+  "distributions": {
+    "answerability": {
+      "answerable": 584,
+      "unanswerable": 167
+    },
+    "generation_model": {
+      "gemini-3.1-flash-lite": 205,
+      "openai/gpt-oss-120b": 238,
+      "claude-sonnet-4-6": 80,
+      "gemini-3.5-flash-lite": 142,
+      "openai/gpt-oss-20b": 25,
+      "missing": 61
+    },
+    "insurer": {
+      "Hastings Direct": 684,
+      "Ageas": 3,
+      "AXA": 3,
+      "Aviva": 28,
+      "AA": 26,
+      "Admiral": 7
+    },
+    "policy_id": {
+      "HD-YD-PC-GW-10-23.pdf": 28,
+      "HD-PC-GW-10-23.pdf": 75,
+      "HD-PYD-PC-GW-06-26.pdf": 253,
+      "ageas-car-essentials-policy-booklet.pdf": 3,
+      "HD-YD-PC-GW-03-26.pdf": 215,
+      "HD-PC-AP-GW-09-24.pdf": 73,
+      "HD-PC-AP-GW-06-25.pdf": 40,
+      "AXA Car Insurance Sample Policy Wording.pdf": 3,
+      "insurance-motor-breakdown-policy-wording-261017-NMDOR0064.pdf": 11,
+      "Insurance_policy_default_v15.pdf": 14,
+      "comprehensive-silver-202505.pdf": 1,
+      "AD-003-040-Your-Car-Insurance-Guide.pdf": 4,
+      "insurance-motor-breakdown-insurance-product-information-document-NMDOR14136.pdf": 3,
+      "aa-car-insurance-policy-booklet-december-2023.pdf": 25,
+      "AD-004-026-Renewal-Brochure.pdf": 3
+    },
+    "policy_version": {
+      "sha256:4c22573acfc414c69c09eefc57ad0a0e5197c2e5613ac44371991a406191d5b4": 28,
+      "sha256:a710f17c1583c5d20f8de5a65eca41c351325123a9dde4484c7c130982842c9d": 75,
+      "sha256:d91f8be4c3d271a9a811bca81a4dfcbdee1305ec9659e4b70e3fd3205a1081d6": 253,
+      "sha256:372a76f928ce646f131dfd17a717cb660b74edd6739ad9374c85d73758bb687a": 3,
+      "sha256:c99c9295dbfb618ee40d25c6197b67b62070714059126a5c201fe990a80bf2c8": 215,
+      "sha256:f6bcb06bab7e6152602fc6ab10b3dc39e81502f75ef2c7e566bdde81185ac646": 73,
+      "sha256:2c1c0f781a64b7444bd78e0fa4b6567a0c3fb822106cc3e99b7c1f1f335bd7c8": 40,
+      "sha256:0c0356ad5424c433a0c07ea77b9d35259bea9468a84c8c73252c60144dd388f8": 3,
+      "sha256:2a9829c84e07bea887455cb9ce401c823b2e4361450e86f917c9178f0096d36b": 11,
+      "sha256:d160ab264343ba5ba4dce261fd77b156f184e09539594026d90f0bef6eaeef18": 14,
+      "sha256:4a936c76307e5123edbf4bc1fc6260edaaf798321237f5c446f0badb71e35edb": 1,
+      "sha256:8da9f16ef826dffb9be9bad0d6b2b3049cabe0ed0aec8e99da46a7202edceafc": 4,
+      "sha256:f0ff9e0f5a8e684929a3b42ffc94acf65d218e699060287bcafbaa224e7113b2": 3,
+      "sha256:a036f8306d547fd7892737e6dc31e95bd3b2d0e37e6522ff30486414ce6bb7f1": 25,
+      "sha256:28faf4e6c52efed1be6128d9ad4a84fce158c9d142ca5d802ab3faae6ad92d52": 3
+    }
+  },
+  "classifier_calls": 0
+}

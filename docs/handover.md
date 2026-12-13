@@ -21,9 +21,8 @@ python scripts/plot_white_paper.py
 
 Outputs go to `reports/analysis/figures/`. The [data catalogue](../data/README.md) distinguishes public results from private assets. The reviewed configuration used 1,633 training rows, checkpoint 410 and frozen contexts. The model judge and the optional Qwen decision checker had different roles. TypeSafe Jev was considered but never used.
 
-## Checks still requiring original files
+## Final evidence and remaining gaps
 
-1. Locate the original generator for the public 76-record HTML export. The private browser worker and public HTML are available, but neither establishes the original public export procedure. Confirm release clearance before any new distribution of individual records.
-2. In the authorised private environment, check split manifests, exclusion reasons, original and amended grade receipts, and paired prediction IDs. Preserve original records and record any correction separately.
-3. Run the [paired punctuation sensitivity check](../reports/d2000_ministral3b_evaluation/refusal_scoring_sensitivity.md) only with access to both original output bundles. Do not mix a revised 0.5 result with the historical 0.8 value.
-4. Resolve the nine-case manual review queue with a policy specialist. Access for individual reviewers and a fresh private GPU run are unverified.
+The [final repository audit](consolidation_audit_2026-12-13.md) records recovered sources and verified aggregates. It identifies the public HTML release commit and the associated private exporter. The original public renderer remains unavailable.
+
+The [data catalogue](../data/README.md#split-reconciliation-and-checksums) reconciles the completed splits and links the saved checksums. For scorers and experimental findings, see the [paired punctuation sensitivity check](../reports/d2000_ministral3b_evaluation/refusal_scoring_sensitivity.md) and the [private blinded evidence review](https://www.kaggle.com/code/scarletthe0116/d2000-shared-temperature-correctness/output). The nine-case review queue still requires a policy specialist.

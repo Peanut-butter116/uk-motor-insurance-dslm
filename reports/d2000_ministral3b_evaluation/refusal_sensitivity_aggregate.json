@@ -1,0 +1,102 @@
+{
+  "t05": {
+    "historical": {
+      "false_refusals": [
+        7,
+        67
+      ],
+      "correct_refusals": [
+        6,
+        9
+      ],
+      "parsed": [
+        70,
+        76
+      ],
+      "citations": [
+        85,
+        91
+      ]
+    },
+    "normalized": {
+      "false_refusals": [
+        7,
+        67
+      ],
+      "correct_refusals": [
+        7,
+        9
+      ],
+      "parsed": [
+        71,
+        76
+      ],
+      "citations": [
+        85,
+        91
+      ]
+    },
+    "changed_counts": {
+      "unanswerable:answer_to_refusal": 1
+    }
+  },
+  "t08": {
+    "historical": {
+      "false_refusals": [
+        2,
+        67
+      ],
+      "correct_refusals": [
+        5,
+        9
+      ],
+      "parsed": [
+        66,
+        76
+      ],
+      "citations": [
+        93,
+        94
+      ]
+    },
+    "normalized": {
+      "false_refusals": [
+        2,
+        67
+      ],
+      "correct_refusals": [
+        6,
+        9
+      ],
+      "parsed": [
+        67,
+        76
+      ],
+      "citations": [
+        93,
+        94
+      ]
+    },
+    "changed_counts": {
+      "unanswerable:answer_to_refusal": 1
+    }
+  },
+  "normalized_paired_transitions": {
+    "answerable": {
+      "answer_to_answer": 60,
+      "refusal_to_answer": 5,
+      "refusal_to_refusal": 2
+    },
+    "unanswerable": {
+      "answer_to_answer": 2,
+      "refusal_to_answer": 1,
+      "refusal_to_refusal": 6
+    }
+  },
+  "provenance": {
+    "baseline": "d2000-matched-temperature-evaluation",
+    "paired": "d2000-paired-temperature-sft-rag",
+    "code_commit": "12af636",
+    "historical_metrics_reproduced": true
+  }
+}

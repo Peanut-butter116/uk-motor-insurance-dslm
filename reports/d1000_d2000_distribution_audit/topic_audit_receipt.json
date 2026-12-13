@@ -1,0 +1,675 @@
+{
+  "scope": "full_source_topics",
+  "status": "complete",
+  "model": "qwen-lm/qwen2.5/transformers/1.5b-instruct/1",
+  "prompt_version": "motor-topic-v1",
+  "prompt_sha256": "e578053f4916e928aeeccfe397e97c68a8f90e82793078e9da21fb955ef0be37",
+  "decoding": {
+    "dtype": "float32",
+    "method": "greedy",
+    "batch_size": 24,
+    "initial_max_new_tokens": 16,
+    "retry_max_new_tokens": 32,
+    "stop": "EOS, exact label, invalid label prefix or token cap",
+    "threads": 4
+  },
+  "chunk_size": 128,
+  "source_versions": {
+    "D1000": 1,
+    "D2000": 4
+  },
+  "expected": {
+    "D1000": 1000,
+    "D2000_only": 988
+  },
+  "hastings_direct_additions": 988,
+  "runtime": {
+    "python": "3.13.18",
+    "machine": "x86_64",
+    "available_cpu_cores": 4
+  },
+  "chunks": {
+    "0": {
+      "counts": {
+        "D1000": {
+          "own_vehicle_damage_repair": 0,
+          "fire_theft_security": 0,
+          "glass_windscreen": 0,
+          "third_party_liability_legal": 0,
+          "courtesy_replacement_vehicle": 1,
+          "breakdown_recovery": 1,
+          "personal_injury_belongings": 0,
+          "drivers_vehicles_permitted_use": 2,
+          "driving_abroad": 0,
+          "claims_policy_administration": 1,
+          "other_unclear": 2,
+          "classification_failed": 60
+        },
+        "D2000_only": {
+          "own_vehicle_damage_repair": 0,
+          "fire_theft_security": 0,
+          "glass_windscreen": 0,
+          "third_party_liability_legal": 0,
+          "courtesy_replacement_vehicle": 0,
+          "breakdown_recovery": 1,
+          "personal_injury_belongings": 0,
+          "drivers_vehicles_permitted_use": 1,
+          "driving_abroad": 1,
+          "claims_policy_administration": 3,
+          "other_unclear": 0,
+          "classification_failed": 55
+        }
+      },
+      "retried": {
+        "D1000": 60,
+        "D2000_only": 55
+      }
+    },
+    "1": {
+      "counts": {
+        "D1000": {
+          "own_vehicle_damage_repair": 0,
+          "fire_theft_security": 0,
+          "glass_windscreen": 0,
+          "third_party_liability_legal": 0,
+          "courtesy_replacement_vehicle": 0,
+          "breakdown_recovery": 2,
+          "personal_injury_belongings": 0,
+          "drivers_vehicles_permitted_use": 0,
+          "driving_abroad": 0,
+          "claims_policy_administration": 2,
+          "other_unclear": 0,
+          "classification_failed": 63
+        },
+        "D2000_only": {
+          "own_vehicle_damage_repair": 0,
+          "fire_theft_security": 0,
+          "glass_windscreen": 0,
+          "third_party_liability_legal": 0,
+          "courtesy_replacement_vehicle": 0,
+          "breakdown_recovery": 1,
+          "personal_injury_belongings": 0,
+          "drivers_vehicles_permitted_use": 6,
+          "driving_abroad": 2,
+          "claims_policy_administration": 2,
+          "other_unclear": 1,
+          "classification_failed": 49
+        }
+      },
+      "retried": {
+        "D1000": 63,
+        "D2000_only": 49
+      }
+    },
+    "2": {
+      "counts": {
+        "D1000": {
+          "own_vehicle_damage_repair": 0,
+          "fire_theft_security": 2,
+          "glass_windscreen": 0,
+          "third_party_liability_legal": 1,
+          "courtesy_replacement_vehicle": 0,
+          "breakdown_recovery": 0,
+          "personal_injury_belongings": 0,
+          "drivers_vehicles_permitted_use": 4,
+          "driving_abroad": 1,
+          "claims_policy_administration": 3,
+          "other_unclear": 0,
+          "classification_failed": 59
+        },
+        "D2000_only": {
+          "own_vehicle_damage_repair": 0,
+          "fire_theft_security": 1,
+          "glass_windscreen": 0,
+          "third_party_liability_legal": 0,
+          "courtesy_replacement_vehicle": 0,
+          "breakdown_recovery": 0,
+          "personal_injury_belongings": 1,
+          "drivers_vehicles_permitted_use": 3,
+          "driving_abroad": 1,
+          "claims_policy_administration": 6,
+          "other_unclear": 0,
+          "classification_failed": 46
+        }
+      },
+      "retried": {
+        "D1000": 59,
+        "D2000_only": 46
+      }
+    },
+    "3": {
+      "counts": {
+        "D1000": {
+          "own_vehicle_damage_repair": 0,
+          "fire_theft_security": 1,
+          "glass_windscreen": 0,
+          "third_party_liability_legal": 0,
+          "courtesy_replacement_vehicle": 0,
+          "breakdown_recovery": 2,
+          "personal_injury_belongings": 0,
+          "drivers_vehicles_permitted_use": 3,
+          "driving_abroad": 1,
+          "claims_policy_administration": 2,
+          "other_unclear": 1,
+          "classification_failed": 49
+        },
+        "D2000_only": {
+          "own_vehicle_damage_repair": 0,
+          "fire_theft_security": 0,
+          "glass_windscreen": 0,
+          "third_party_liability_legal": 0,
+          "courtesy_replacement_vehicle": 2,
+          "breakdown_recovery": 1,
+          "personal_injury_belongings": 0,
+          "drivers_vehicles_permitted_use": 4,
+          "driving_abroad": 0,
+          "claims_policy_administration": 1,
+          "other_unclear": 0,
+          "classification_failed": 61
+        }
+      },
+      "retried": {
+        "D1000": 49,
+        "D2000_only": 61
+      }
+    },
+    "4": {
+      "counts": {
+        "D1000": {
+          "own_vehicle_damage_repair": 0,
+          "fire_theft_security": 0,
+          "glass_windscreen": 0,
+          "third_party_liability_legal": 0,
+          "courtesy_replacement_vehicle": 0,
+          "breakdown_recovery": 1,
+          "personal_injury_belongings": 0,
+          "drivers_vehicles_permitted_use": 5,
+          "driving_abroad": 2,
+          "claims_policy_administration": 3,
+          "other_unclear": 3,
+          "classification_failed": 60
+        },
+        "D2000_only": {
+          "own_vehicle_damage_repair": 0,
+          "fire_theft_security": 0,
+          "glass_windscreen": 0,
+          "third_party_liability_legal": 0,
+          "courtesy_replacement_vehicle": 1,
+          "breakdown_recovery": 0,
+          "personal_injury_belongings": 0,
+          "drivers_vehicles_permitted_use": 3,
+          "driving_abroad": 1,
+          "claims_policy_administration": 0,
+          "other_unclear": 1,
+          "classification_failed": 48
+        }
+      },
+      "retried": {
+        "D1000": 60,
+        "D2000_only": 48
+      }
+    },
+    "5": {
+      "counts": {
+        "D1000": {
+          "own_vehicle_damage_repair": 0,
+          "fire_theft_security": 0,
+          "glass_windscreen": 0,
+          "third_party_liability_legal": 0,
+          "courtesy_replacement_vehicle": 0,
+          "breakdown_recovery": 0,
+          "personal_injury_belongings": 0,
+          "drivers_vehicles_permitted_use": 1,
+          "driving_abroad": 0,
+          "claims_policy_administration": 0,
+          "other_unclear": 1,
+          "classification_failed": 61
+        },
+        "D2000_only": {
+          "own_vehicle_damage_repair": 0,
+          "fire_theft_security": 0,
+          "glass_windscreen": 0,
+          "third_party_liability_legal": 0,
+          "courtesy_replacement_vehicle": 0,
+          "breakdown_recovery": 0,
+          "personal_injury_belongings": 0,
+          "drivers_vehicles_permitted_use": 0,
+          "driving_abroad": 3,
+          "claims_policy_administration": 1,
+          "other_unclear": 1,
+          "classification_failed": 60
+        }
+      },
+      "retried": {
+        "D1000": 61,
+        "D2000_only": 60
+      }
+    },
+    "6": {
+      "counts": {
+        "D1000": {
+          "own_vehicle_damage_repair": 0,
+          "fire_theft_security": 0,
+          "glass_windscreen": 0,
+          "third_party_liability_legal": 0,
+          "courtesy_replacement_vehicle": 0,
+          "breakdown_recovery": 0,
+          "personal_injury_belongings": 0,
+          "drivers_vehicles_permitted_use": 1,
+          "driving_abroad": 0,
+          "claims_policy_administration": 0,
+          "other_unclear": 0,
+          "classification_failed": 59
+        },
+        "D2000_only": {
+          "own_vehicle_damage_repair": 0,
+          "fire_theft_security": 0,
+          "glass_windscreen": 0,
+          "third_party_liability_legal": 0,
+          "courtesy_replacement_vehicle": 1,
+          "breakdown_recovery": 2,
+          "personal_injury_belongings": 1,
+          "drivers_vehicles_permitted_use": 4,
+          "driving_abroad": 0,
+          "claims_policy_administration": 4,
+          "other_unclear": 0,
+          "classification_failed": 56
+        }
+      },
+      "retried": {
+        "D1000": 59,
+        "D2000_only": 56
+      }
+    },
+    "7": {
+      "counts": {
+        "D1000": {
+          "own_vehicle_damage_repair": 0,
+          "fire_theft_security": 0,
+          "glass_windscreen": 0,
+          "third_party_liability_legal": 0,
+          "courtesy_replacement_vehicle": 0,
+          "breakdown_recovery": 1,
+          "personal_injury_belongings": 0,
+          "drivers_vehicles_permitted_use": 1,
+          "driving_abroad": 1,
+          "claims_policy_administration": 3,
+          "other_unclear": 0,
+          "classification_failed": 55
+        },
+        "D2000_only": {
+          "own_vehicle_damage_repair": 0,
+          "fire_theft_security": 1,
+          "glass_windscreen": 1,
+          "third_party_liability_legal": 0,
+          "courtesy_replacement_vehicle": 2,
+          "breakdown_recovery": 0,
+          "personal_injury_belongings": 0,
+          "drivers_vehicles_permitted_use": 1,
+          "driving_abroad": 1,
+          "claims_policy_administration": 1,
+          "other_unclear": 0,
+          "classification_failed": 60
+        }
+      },
+      "retried": {
+        "D1000": 55,
+        "D2000_only": 60
+      }
+    },
+    "8": {
+      "counts": {
+        "D1000": {
+          "own_vehicle_damage_repair": 0,
+          "fire_theft_security": 1,
+          "glass_windscreen": 0,
+          "third_party_liability_legal": 0,
+          "courtesy_replacement_vehicle": 0,
+          "breakdown_recovery": 3,
+          "personal_injury_belongings": 1,
+          "drivers_vehicles_permitted_use": 2,
+          "driving_abroad": 0,
+          "claims_policy_administration": 5,
+          "other_unclear": 0,
+          "classification_failed": 57
+        },
+        "D2000_only": {
+          "own_vehicle_damage_repair": 0,
+          "fire_theft_security": 1,
+          "glass_windscreen": 0,
+          "third_party_liability_legal": 0,
+          "courtesy_replacement_vehicle": 1,
+          "breakdown_recovery": 2,
+          "personal_injury_belongings": 1,
+          "drivers_vehicles_permitted_use": 3,
+          "driving_abroad": 0,
+          "claims_policy_administration": 3,
+          "other_unclear": 0,
+          "classification_failed": 48
+        }
+      },
+      "retried": {
+        "D1000": 57,
+        "D2000_only": 48
+      }
+    },
+    "9": {
+      "counts": {
+        "D1000": {
+          "own_vehicle_damage_repair": 0,
+          "fire_theft_security": 1,
+          "glass_windscreen": 0,
+          "third_party_liability_legal": 0,
+          "courtesy_replacement_vehicle": 1,
+          "breakdown_recovery": 0,
+          "personal_injury_belongings": 0,
+          "drivers_vehicles_permitted_use": 2,
+          "driving_abroad": 1,
+          "claims_policy_administration": 5,
+          "other_unclear": 0,
+          "classification_failed": 54
+        },
+        "D2000_only": {
+          "own_vehicle_damage_repair": 0,
+          "fire_theft_security": 0,
+          "glass_windscreen": 0,
+          "third_party_liability_legal": 0,
+          "courtesy_replacement_vehicle": 1,
+          "breakdown_recovery": 3,
+          "personal_injury_belongings": 0,
+          "drivers_vehicles_permitted_use": 5,
+          "driving_abroad": 1,
+          "claims_policy_administration": 0,
+          "other_unclear": 1,
+          "classification_failed": 53
+        }
+      },
+      "retried": {
+        "D1000": 54,
+        "D2000_only": 53
+      }
+    },
+    "10": {
+      "counts": {
+        "D1000": {
+          "own_vehicle_damage_repair": 0,
+          "fire_theft_security": 0,
+          "glass_windscreen": 0,
+          "third_party_liability_legal": 0,
+          "courtesy_replacement_vehicle": 0,
+          "breakdown_recovery": 2,
+          "personal_injury_belongings": 0,
+          "drivers_vehicles_permitted_use": 3,
+          "driving_abroad": 0,
+          "claims_policy_administration": 2,
+          "other_unclear": 0,
+          "classification_failed": 61
+        },
+        "D2000_only": {
+          "own_vehicle_damage_repair": 0,
+          "fire_theft_security": 0,
+          "glass_windscreen": 2,
+          "third_party_liability_legal": 0,
+          "courtesy_replacement_vehicle": 0,
+          "breakdown_recovery": 0,
+          "personal_injury_belongings": 0,
+          "drivers_vehicles_permitted_use": 1,
+          "driving_abroad": 2,
+          "claims_policy_administration": 0,
+          "other_unclear": 0,
+          "classification_failed": 55
+        }
+      },
+      "retried": {
+        "D1000": 61,
+        "D2000_only": 55
+      }
+    },
+    "11": {
+      "counts": {
+        "D1000": {
+          "own_vehicle_damage_repair": 0,
+          "fire_theft_security": 0,
+          "glass_windscreen": 0,
+          "third_party_liability_legal": 0,
+          "courtesy_replacement_vehicle": 0,
+          "breakdown_recovery": 2,
+          "personal_injury_belongings": 0,
+          "drivers_vehicles_permitted_use": 3,
+          "driving_abroad": 1,
+          "claims_policy_administration": 3,
+          "other_unclear": 1,
+          "classification_failed": 51
+        },
+        "D2000_only": {
+          "own_vehicle_damage_repair": 0,
+          "fire_theft_security": 0,
+          "glass_windscreen": 0,
+          "third_party_liability_legal": 0,
+          "courtesy_replacement_vehicle": 2,
+          "breakdown_recovery": 1,
+          "personal_injury_belongings": 0,
+          "drivers_vehicles_permitted_use": 6,
+          "driving_abroad": 0,
+          "claims_policy_administration": 3,
+          "other_unclear": 0,
+          "classification_failed": 55
+        }
+      },
+      "retried": {
+        "D1000": 51,
+        "D2000_only": 55
+      }
+    },
+    "12": {
+      "counts": {
+        "D1000": {
+          "own_vehicle_damage_repair": 0,
+          "fire_theft_security": 0,
+          "glass_windscreen": 0,
+          "third_party_liability_legal": 0,
+          "courtesy_replacement_vehicle": 1,
+          "breakdown_recovery": 2,
+          "personal_injury_belongings": 0,
+          "drivers_vehicles_permitted_use": 7,
+          "driving_abroad": 1,
+          "claims_policy_administration": 0,
+          "other_unclear": 2,
+          "classification_failed": 46
+        },
+        "D2000_only": {
+          "own_vehicle_damage_repair": 0,
+          "fire_theft_security": 1,
+          "glass_windscreen": 0,
+          "third_party_liability_legal": 0,
+          "courtesy_replacement_vehicle": 0,
+          "breakdown_recovery": 1,
+          "personal_injury_belongings": 0,
+          "drivers_vehicles_permitted_use": 3,
+          "driving_abroad": 2,
+          "claims_policy_administration": 1,
+          "other_unclear": 0,
+          "classification_failed": 61
+        }
+      },
+      "retried": {
+        "D1000": 46,
+        "D2000_only": 61
+      }
+    },
+    "13": {
+      "counts": {
+        "D1000": {
+          "own_vehicle_damage_repair": 0,
+          "fire_theft_security": 0,
+          "glass_windscreen": 0,
+          "third_party_liability_legal": 0,
+          "courtesy_replacement_vehicle": 1,
+          "breakdown_recovery": 1,
+          "personal_injury_belongings": 0,
+          "drivers_vehicles_permitted_use": 0,
+          "driving_abroad": 0,
+          "claims_policy_administration": 4,
+          "other_unclear": 1,
+          "classification_failed": 55
+        },
+        "D2000_only": {
+          "own_vehicle_damage_repair": 0,
+          "fire_theft_security": 0,
+          "glass_windscreen": 0,
+          "third_party_liability_legal": 0,
+          "courtesy_replacement_vehicle": 0,
+          "breakdown_recovery": 1,
+          "personal_injury_belongings": 2,
+          "drivers_vehicles_permitted_use": 4,
+          "driving_abroad": 0,
+          "claims_policy_administration": 1,
+          "other_unclear": 1,
+          "classification_failed": 57
+        }
+      },
+      "retried": {
+        "D1000": 55,
+        "D2000_only": 57
+      }
+    },
+    "14": {
+      "counts": {
+        "D1000": {
+          "own_vehicle_damage_repair": 0,
+          "fire_theft_security": 0,
+          "glass_windscreen": 1,
+          "third_party_liability_legal": 0,
+          "courtesy_replacement_vehicle": 0,
+          "breakdown_recovery": 0,
+          "personal_injury_belongings": 0,
+          "drivers_vehicles_permitted_use": 1,
+          "driving_abroad": 0,
+          "claims_policy_administration": 2,
+          "other_unclear": 0,
+          "classification_failed": 55
+        },
+        "D2000_only": {
+          "own_vehicle_damage_repair": 0,
+          "fire_theft_security": 1,
+          "glass_windscreen": 1,
+          "third_party_liability_legal": 0,
+          "courtesy_replacement_vehicle": 0,
+          "breakdown_recovery": 1,
+          "personal_injury_belongings": 0,
+          "drivers_vehicles_permitted_use": 0,
+          "driving_abroad": 0,
+          "claims_policy_administration": 3,
+          "other_unclear": 0,
+          "classification_failed": 63
+        }
+      },
+      "retried": {
+        "D1000": 55,
+        "D2000_only": 63
+      }
+    },
+    "15": {
+      "counts": {
+        "D1000": {
+          "own_vehicle_damage_repair": 0,
+          "fire_theft_security": 0,
+          "glass_windscreen": 0,
+          "third_party_liability_legal": 0,
+          "courtesy_replacement_vehicle": 0,
+          "breakdown_recovery": 0,
+          "personal_injury_belongings": 1,
+          "drivers_vehicles_permitted_use": 0,
+          "driving_abroad": 0,
+          "claims_policy_administration": 1,
+          "other_unclear": 4,
+          "classification_failed": 31
+        },
+        "D2000_only": {
+          "own_vehicle_damage_repair": 0,
+          "fire_theft_security": 0,
+          "glass_windscreen": 0,
+          "third_party_liability_legal": 0,
+          "courtesy_replacement_vehicle": 0,
+          "breakdown_recovery": 0,
+          "personal_injury_belongings": 0,
+          "drivers_vehicles_permitted_use": 1,
+          "driving_abroad": 0,
+          "claims_policy_administration": 0,
+          "other_unclear": 0,
+          "classification_failed": 30
+        }
+      },
+      "retried": {
+        "D1000": 31,
+        "D2000_only": 30
+      }
+    }
+  },
+  "elapsed_seconds": 3582.94,
+  "pre_install_environment": {
+    "python": "3.13.18",
+    "implementation": "CPython",
+    "system": "Linux",
+    "machine": "x86_64",
+    "libc": "glibc",
+    "libc_version": "2.39",
+    "available_cpu_cores": 4,
+    "expected_packages": {
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.5.2",
+      "filelock": "4.2.12",
+      "fsspec": "2026.9.0",
+      "hf-xet": "1.8.0",
+      "huggingface-hub": "0.36.0",
+      "idna": "3.20",
+      "jinja2": "3.1.6",
+      "markupsafe": "3.0.4",
+      "mpmath": "1.3.0",
+      "networkx": "3.7",
+      "numpy": "2.5.5",
+      "packaging": "26.3",
+      "pyyaml": "6.0.3",
+      "regex": "2026.11.19",
+      "requests": "2.34.2",
+      "safetensors": "0.6.2",
+      "setuptools": "84.2.1",
+      "sympy": "1.14.0",
+      "tokenizers": "0.22.1",
+      "torch": "2.9.1+cpu",
+      "tqdm": "4.70.1",
+      "transformers": "4.57.1",
+      "typing-extensions": "4.16.0",
+      "urllib3": "2.8.0"
+    },
+    "installed_packages": {
+      "certifi": "2026.10.23",
+      "charset-normalizer": "3.4.9",
+      "filelock": "4.2.4",
+      "fsspec": "2025.12.0",
+      "hf-xet": "1.7.0",
+      "huggingface-hub": "1.33.0",
+      "idna": "3.20",
+      "jinja2": "3.1.6",
+      "markupsafe": "3.0.4",
+      "mpmath": "1.3.0",
+      "networkx": "3.7",
+      "numpy": "2.1.3",
+      "packaging": "26.3",
+      "pyyaml": "6.0.3",
+      "regex": "2025.11.3",
+      "requests": "2.34.2",
+      "safetensors": "0.8.0",
+      "setuptools": "81.0.0",
+      "sympy": "1.14.0",
+      "tokenizers": "0.23.3",
+      "torch": "2.11.0+cpu",
+      "tqdm": "4.67.3",
+      "transformers": "5.20.2",
+      "typing-extensions": "4.16.0",
+      "urllib3": "2.8.0"
+    },
+    "versions_match": false
+  },
+  "offline_wheelhouse_used": true
+}

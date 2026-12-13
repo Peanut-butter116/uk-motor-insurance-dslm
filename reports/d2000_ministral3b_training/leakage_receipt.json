@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "source_rows": 1988,
+  "protected_questions": 170,
+  "exact_rows": 0,
+  "near_rows": 0,
+  "method": "normalized character SequenceMatcher >=0.85"
+}
