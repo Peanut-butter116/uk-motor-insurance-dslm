@@ -23,6 +23,7 @@ Sijia He prepared these three editable documents for the Tech Mahindra Makers La
 | Trace the figures | [Evidence by finding](#find-the-evidence), [White paper plots](reports/analysis/figures/), [130-row results register](reports/analysis/TechM_Evidence_Register.csv) and [data catalogue](data/README.md) |
 | Check the training data | [Source history](docs/dataset_sources.md), [frozen question schema](data/gold/SCHEMA.md), [training split and private assets](REPRODUCE.md) |
 | Run a local check | [Two fictional records](#clean-checkout-walkthrough) or the [private batch guide](#run-a-larger-private-dataset) |
+| Review weekly presentations | [Weekly slides and meeting PDF](slides/README.md) |
 | Review earlier experiments | [October baseline](experiments/2026-10-20/README.md), [D1000 report](D1000.md), [D1500 results](reports/analysis/D1500_Metrics.csv), [D2000 review](reports/d2000_ministral3b_evaluation/) |
 | Try the website | [Saved examples](https://peanut-butter116.github.io/insurance-dslm-demo/), [76-question viewer](https://peanut-butter116.github.io/insurance-dslm-demo/test-set.html), [user manual](https://peanut-butter116.github.io/insurance-dslm-demo/handover.html) |
 
@@ -49,6 +50,7 @@ These are archived, single-seed results. Eight shared pairs still have unresolve
 | Location | Contents |
 | --- | --- |
 | [deliverables/](deliverables/) | Final report, white paper and presentation |
+| [slides/](slides/) | Weekly meeting decks, the accuracy summary and notes on historical scoring |
 | [data/](data/README.md) and [docs/](docs/) | Dataset versions, access, provenance, schema and historical protocols |
 | [cloud/](cloud/) | Hosted data generation, training and evaluation jobs. Start with [REPRODUCE.md](REPRODUCE.md) before staging any notebook. |
 | [src/](src/), [configs/](configs/) and [train/](train/) | Policy ingestion, retrieval, settings and training utilities |
