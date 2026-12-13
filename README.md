@@ -82,7 +82,7 @@ git clone https://github.com/Peanut-butter116/uk-motor-insurance-dslm.git
 cd uk-motor-insurance-dslm
 python3 -m venv .venv
 . .venv/bin/activate
-python -m pip install pytest
+python -m pip install -r requirements-test.txt
 python -m pytest tests/ -q
 python scripts/check_handover.py
 
