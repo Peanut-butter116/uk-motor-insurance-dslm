@@ -4,18 +4,17 @@
 
 **Main research repository** | Sijia He | Tech Mahindra Makers Lab, London
 
+> **Student research project**
+> Sijia He developed this prototype during her internship at Tech Mahindra Makers Lab in London. It is for education and research only. Commercial or industrial use is not permitted. The saved responses are experimental and should not be used to make insurance or claims decisions.
+
 This Tech Mahindra Makers Lab project studies whether a small language model can answer UK motor insurance questions from retrieved policy wording and refuse when the wording is insufficient. At each temperature, the automated review confirmed **37 fully correct and supported answers out of 67 answerable questions (55.2%)**. Only 32 questions met both criteria at both temperatures. At the selected setting of 0.5, the model also declined six of nine unanswerable questions.
-
-## Final presentation
-
-The [final presentation](deliverables/TechM_Presentation.pptx) covers the use case, training, evaluation, demo and recommendations in 15 main slides. Four appendix slides provide detailed comparisons. Select **Download raw file** and open the deck in PowerPoint to see the notes in Presenter View.
 
 ## Start here
 
 | What you want to do | Start with |
 | --- | --- |
 | Review consolidation and provenance | [Final repository audit](docs/consolidation_audit_2026-12-13.md) |
-| Understand the project | [Final presentation](#final-presentation), then the [experiment index](#reproduce-an-experiment) |
+| Understand the project | [Results and limitations](#how-to-interpret-the-results), then the [experiment index](#reproduce-an-experiment) |
 | Trace the figures | [Evidence by finding](#find-the-evidence), [Research plots](reports/analysis/figures/), [130-row results register](reports/analysis/TechM_Evidence_Register.csv) and [data catalogue](data/README.md) |
 | Check the training data | [Source history](docs/dataset_sources.md), [frozen question schema](data/gold/SCHEMA.md), [training split and private assets](REPRODUCE.md) |
 | Run a local check | [Two fictional records](#clean-checkout-walkthrough) or the [private batch guide](#run-a-larger-private-dataset) |
@@ -45,7 +44,6 @@ These are archived, single-seed results. Eight shared pairs still have unresolve
 
 | Location | Contents |
 | --- | --- |
-| [deliverables/](deliverables/) | Final presentation |
 | [slides/](slides/) | Weekly meeting decks, the accuracy summary and notes on historical scoring |
 | [data/](data/README.md) and [docs/](docs/) | Dataset versions, access, provenance, schema and historical protocols |
 | [cloud/](cloud/) | Hosted data generation, training and evaluation jobs. Start with [REPRODUCE.md](REPRODUCE.md) before staging any notebook. |

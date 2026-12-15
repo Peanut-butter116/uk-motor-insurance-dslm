@@ -1,6 +1,6 @@
 # Weekly research presentations
 
-These are historical updates from Sijia He’s Tech Mahindra Makers Lab internship. Select a PowerPoint and choose **Download raw file** to use Presenter View. For the final findings, start with the [approved final presentation](../deliverables/TechM_Presentation.pptx).
+These are historical updates from Sijia He’s Tech Mahindra Makers Lab internship. Select a PowerPoint and choose **Download raw file** to use Presenter View. For the final findings, see the [evaluation results](../README.md#how-to-interpret-the-results).
 
 | Period | Slides | What to look for |
 | --- | --- | --- |
