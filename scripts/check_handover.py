@@ -8,9 +8,9 @@ ROOT = Path(__file__).resolve().parents[1]
 REPORTS = ROOT / 'reports'
 FINAL = REPORTS / 'd2000_ministral3b_evaluation'
 REVIEWED_DOCUMENTS = {
-    Path("deliverables/TechM_Internship_Report.docx"): "f0e080af049148919d0e0332d2794c92d442bce246321ab678917fe0ef7c4b96",
+    Path("deliverables/TechM_Internship_Report.pdf"): "d12167f0b3e498f98af3f843f7eeea297f90b2b02fe593557434e11a9cabd58b",
     Path("deliverables/TechM_Presentation.pptx"): "eb20b0a91f5b415538601392d220fe8031b07f021c12741b4130040dd02801ad",
-    Path("deliverables/TechM_White_Paper.docx"): "253c7b6f2179b857614664e46e60345c0606ad4a2c6f8cc445dd66861b64230e",
+    Path("deliverables/TechM_White_Paper.pdf"): "e6f98c22865ff17e97d67b7dffdcad723be1c5bb3d37a5ac7822b442fc3907a5",
 }
 
 
