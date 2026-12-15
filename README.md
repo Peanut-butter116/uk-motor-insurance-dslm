@@ -1,5 +1,7 @@
 # UK motor insurance policy-grounded question answering
 
+**[Open the live demo](https://peanut-butter116.github.io/insurance-dslm-demo)**
+
 **Main research repository** | Sijia He | Tech Mahindra Makers Lab, London
 
 This Tech Mahindra Makers Lab project studies whether a small language model can answer UK motor insurance questions from retrieved policy wording and refuse when the wording is insufficient. At each temperature, the automated review confirmed **37 fully correct and supported answers out of 67 answerable questions (55.2%)**. Only 32 questions met both criteria at both temperatures. At the selected setting of 0.5, the model also declined six of nine unanswerable questions.
