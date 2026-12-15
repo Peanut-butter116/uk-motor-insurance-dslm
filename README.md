@@ -6,23 +6,17 @@
 
 This Tech Mahindra Makers Lab project studies whether a small language model can answer UK motor insurance questions from retrieved policy wording and refuse when the wording is insufficient. At each temperature, the automated review confirmed **37 fully correct and supported answers out of 67 answerable questions (55.2%)**. Only 32 questions met both criteria at both temperatures. At the selected setting of 0.5, the model also declined six of nine unanswerable questions.
 
-## Final deliverables
+## Final presentation
 
-Sijia He prepared these three documents for the Tech Mahindra Makers Lab internship. Open either PDF to read it on GitHub. For the presentation, select **Download raw file** and open it in PowerPoint to use Presenter View.
-
-| File | When to use it |
-| --- | --- |
-| [TechM_Presentation.pptx](deliverables/TechM_Presentation.pptx) | Start here for the project overview. The 15 main slides cover the use case, training, evaluation, demo and recommendations. Use Presenter View for the embedded notes and the four appendix slides for detailed comparisons. |
-| [TechM_White_Paper.pdf](deliverables/TechM_White_Paper.pdf) | Read Sections 1–4 for the research question, related work, datasets and methods. Sections 5–9 compare models, training sets, retrieval, temperature and the Qwen checker. Section 10 discusses limitations and conclusions. Appendix A explains how to reconstruct the measures. |
-| [TechM_Internship_Report.pdf](deliverables/TechM_Internship_Report.pdf) | Read this one-page reflection for Sijia’s contributions, what she learnt from the experiments and acknowledgements to her mentors and the Makers Lab team. |
+The [final presentation](deliverables/TechM_Presentation.pptx) covers the use case, training, evaluation, demo and recommendations in 15 main slides. Four appendix slides provide detailed comparisons. Select **Download raw file** and open the deck in PowerPoint to see the notes in Presenter View.
 
 ## Start here
 
 | What you want to do | Start with |
 | --- | --- |
 | Review consolidation and provenance | [Final repository audit](docs/consolidation_audit_2026-12-13.md) |
-| Understand the project | [Final documents](#final-deliverables), then the [experiment index](#reproduce-an-experiment) |
-| Trace the figures | [Evidence by finding](#find-the-evidence), [White paper plots](reports/analysis/figures/), [130-row results register](reports/analysis/TechM_Evidence_Register.csv) and [data catalogue](data/README.md) |
+| Understand the project | [Final presentation](#final-presentation), then the [experiment index](#reproduce-an-experiment) |
+| Trace the figures | [Evidence by finding](#find-the-evidence), [Research plots](reports/analysis/figures/), [130-row results register](reports/analysis/TechM_Evidence_Register.csv) and [data catalogue](data/README.md) |
 | Check the training data | [Source history](docs/dataset_sources.md), [frozen question schema](data/gold/SCHEMA.md), [training split and private assets](REPRODUCE.md) |
 | Run a local check | [Two fictional records](#clean-checkout-walkthrough) or the [private batch guide](#run-a-larger-private-dataset) |
 | Review weekly presentations | [Weekly slides and meeting PDF](slides/README.md) |
@@ -51,7 +45,7 @@ These are archived, single-seed results. Eight shared pairs still have unresolve
 
 | Location | Contents |
 | --- | --- |
-| [deliverables/](deliverables/) | Final report, white paper and presentation |
+| [deliverables/](deliverables/) | Final presentation |
 | [slides/](slides/) | Weekly meeting decks, the accuracy summary and notes on historical scoring |
 | [data/](data/README.md) and [docs/](docs/) | Dataset versions, access, provenance, schema and historical protocols |
 | [cloud/](cloud/) | Hosted data generation, training and evaluation jobs. Start with [REPRODUCE.md](REPRODUCE.md) before staging any notebook. |

@@ -8,9 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 REPORTS = ROOT / 'reports'
 FINAL = REPORTS / 'd2000_ministral3b_evaluation'
 REVIEWED_DOCUMENTS = {
-    Path("deliverables/TechM_Internship_Report.pdf"): "d12167f0b3e498f98af3f843f7eeea297f90b2b02fe593557434e11a9cabd58b",
     Path("deliverables/TechM_Presentation.pptx"): "eb20b0a91f5b415538601392d220fe8031b07f021c12741b4130040dd02801ad",
-    Path("deliverables/TechM_White_Paper.pdf"): "e6f98c22865ff17e97d67b7dffdcad723be1c5bb3d37a5ac7822b442fc3907a5",
 }
 
 
@@ -57,7 +55,7 @@ def check():
     assert checkpoint['training_rows'] == export['training_rows']
     assert checkpoint['validation_rows'] == export['validation_rows']
     assert checkpoint['reload_passed'] and checkpoint['publication_readback_passed']
-    print(f"Verified {len(REVIEWED_DOCUMENTS)} documents and {len(rows)} register rows.")
+    print(f"Verified {len(REVIEWED_DOCUMENTS)} presentation and {len(rows)} register rows.")
 
 
 if __name__ == '__main__':
